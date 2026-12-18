@@ -4724,21 +4724,6 @@
     "catalogSource": "Romspedia"
   },
   {
-    "id": "romspedia-sbk-09-superbike-world-championship-europe",
-    "title": "SBK 09 - Superbike World Championship (Europe)",
-    "category": "PSP",
-    "image": "https://static.romspedia.com/webp/roms/sbk-09-superbike-world-championship-psp-cover-europe.webp",
-    "cover": "https://static.romspedia.com/webp/roms/sbk-09-superbike-world-championship-psp-cover-europe.webp",
-    "screenshots": [],
-    "description": "Explore this PlayStation Portable game on BILALXGAMER. Check the original source page for its release information and game specifications. This listing is for game information and cover artwork; use your own legally created game backup with PPSSPP.",
-    "download": "https://www.romspedia.com/roms/playstation-portable/sbk-09-superbike-world-championship-europe",
-    "downloadLabel": "VIEW GAME DETAILS",
-    "source": "https://www.romspedia.com/roms/playstation-portable/sbk-09-superbike-world-championship-europe",
-    "emulator": "PPSSPP",
-    "format": "See original game details",
-    "catalogSource": "Romspedia"
-  },
-  {
     "id": "romspedia-undead-knights-europe",
     "title": "Undead Knights (Europe)",
     "category": "PSP",
@@ -4749,6 +4734,21 @@
     "download": "https://www.romspedia.com/roms/playstation-portable/undead-knights-europe",
     "downloadLabel": "VIEW GAME DETAILS",
     "source": "https://www.romspedia.com/roms/playstation-portable/undead-knights-europe",
+    "emulator": "PPSSPP",
+    "format": "See original game details",
+    "catalogSource": "Romspedia"
+  },
+  {
+    "id": "romspedia-sbk-09-superbike-world-championship-europe",
+    "title": "SBK 09 - Superbike World Championship (Europe)",
+    "category": "PSP",
+    "image": "https://static.romspedia.com/webp/roms/sbk-09-superbike-world-championship-psp-cover-europe.webp",
+    "cover": "https://static.romspedia.com/webp/roms/sbk-09-superbike-world-championship-psp-cover-europe.webp",
+    "screenshots": [],
+    "description": "Explore this PlayStation Portable game on BILALXGAMER. Check the original source page for its release information and game specifications. This listing is for game information and cover artwork; use your own legally created game backup with PPSSPP.",
+    "download": "https://www.romspedia.com/roms/playstation-portable/sbk-09-superbike-world-championship-europe",
+    "downloadLabel": "VIEW GAME DETAILS",
+    "source": "https://www.romspedia.com/roms/playstation-portable/sbk-09-superbike-world-championship-europe",
     "emulator": "PPSSPP",
     "format": "See original game details",
     "catalogSource": "Romspedia"
