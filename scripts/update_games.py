@@ -135,7 +135,7 @@ def curated_games():
  ]
 def main():
  old=json.loads(DB.read_text(encoding="utf-8")) if DB.exists() else []
- keep=[g for g in old if (g.get("category")=="PS2" or (g.get("category")=="PSP" and not str(g.get("id","")).startswith("romspedia-"))) and not str(g.get("title","")).startswith("Example ")]
+ keep=[g for g in old if (g.get("category")=="PS2" or (g.get("category")=="PSP" and not str(g.get("id","")).startswith("romspedia-") and g.get("id")!="psp-god-of-war-chains-of-olympus")) and not str(g.get("title","")).startswith("Example ")]
  try:p=psp_games()
  except Exception as e:print("PPSSPP Store feed skipped:",e);p=[]
  try:a=android_games()
