@@ -35,10 +35,16 @@ def android_games():
    if m:image=unescape(m.group(1))
   out.append({"id":"itch-android-"+re.sub(r"[^a-z0-9]+","-",name.lower()),"title":name,"category":"Android","image":image,"cover":image,"screenshots":[],"description":desc,"download":link,"source":"https://itch.io","emulator":"Android"})
  return out
+def curated_games():
+ return [
+  {"id":"psp-glitchy-psp","title":"Glitchy PSP","category":"PSP","image":"https://img.itch.zone/aW1nLzEwMzE4NTg2LnBuZw==/original/q7SMpR.png","cover":"https://img.itch.zone/aW1nLzEwMzE4NTg2LnBuZw==/original/q7SMpR.png","screenshots":["https://dlhb.gamebrew.org/psphomebrew/glitchypsp3.png","https://dlhb.gamebrew.org/psphomebrew/glitchypsp4.png","https://dlhb.gamebrew.org/psphomebrew/glitchypsp5.png","https://dlhb.gamebrew.org/psphomebrew/glitchypsp6.png","https://dlhb.gamebrew.org/psphomebrew/glitchypsp7.png","https://dlhb.gamebrew.org/psphomebrew/glitchypsp8.png"],"description":"A 2D PSP homebrew platform game. Help Glitchy escape an unfinished project, use glitch and debug powers, explore levels and overcome enemies.","download":"https://luigi2498.itch.io/glitchy-psp","downloadLabel":"DOWNLOAD ISO / CSO","source":"https://www.gamebrew.org/wiki/Glitchy_PSP","emulator":"PPSSPP","genre":"Platformer / Adventure","developer":"Andres Aguilar (luigi2498)","version":"0.10","fileSize":"CSO 10 MB / ISO 127 MB","release":"2022","format":"ISO / CSO"},
+  {"id":"ps2-super-mario-war","title":"Super Mario War (PS2 Homebrew)","category":"PS2","image":"https://cdn.thegamesdb.net/images/original/boxart/front/40138-1.png","cover":"https://cdn.thegamesdb.net/images/original/boxart/front/40138-1.png","screenshots":["https://cdn.thegamesdb.net/images/medium/screenshot/40138-1.jpg","https://images.igdb.com/igdb/image/upload/t_1080p_2x/sc83k2.webp"],"description":"A fan-made multiplayer platform battle game ported to PS2. Stomp opponents to score points, play against CPU players and enjoy several game modes. The PS2 release is listed as a ready-to-run ISO homebrew build.","download":"https://www.psx-place.com/resources/super-mario-war.429/","downloadLabel":"GET PS2 ISO","source":"https://www.psx-place.com/resources/super-mario-war.429/","emulator":"AetherSX2 / PCSX2 / OPL","genre":"Action / Party","developer":"PS2 port by evilo; uploaded by kozarovv","version":"1.10r6 ISO","fileSize":"See source page","release":"2006 PS2 port","format":"ISO"}
+ ]
+
 def main():
  old=json.loads(DB.read_text(encoding="utf-8")) if DB.exists() else []
  keep=[g for g in old if g.get("category")=="PS2" and not str(g.get("title","")).startswith("Example ")]
- p,a=psp_games(),android_games();seen=set();result=[]
+ p,a=psp_games(),android_games();p.extend(curated_games());seen=set();result=[]
  for g in keep+p+a:
   k=(g.get("category"),clean(g.get("title")).lower())
   if k not in seen:seen.add(k);result.append(g)
