@@ -1,11 +1,164 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>BilalXGamer</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+<title>BILALXGAMER - MOD GAMING ZONE</title>
+<meta name="description" content="Download PSP and PS2 games, Android games, emulator files and gaming guides at BILALXGAMER.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#101010;color:#f5f5f5;font-family:Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+header{background:#191919;border-bottom:1px solid #333;padding:18px 5%}
+.top{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.logo{font-size:23px;font-weight:900;color:#ff8a24}
+.logo span{color:white}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{font-size:14px;color:#ddd}
+nav a:hover{color:#ff8a24}
+.hero{max-width:1200px;margin:30px auto;padding:45px 25px;background:linear-gradient(120deg,#292016,#171717 65%);border:1px solid #49311d;border-radius:14px;text-align:center}
+.hero h1{font-size:34px;margin-bottom:15px}
+.hero h1 span{color:#ff8a24}
+.hero p{color:#bbb;line-height:1.7;max-width:650px;margin:0 auto 22px}
+.search{width:100%;max-width:550px;padding:15px;border:1px solid #555;border-radius:8px;background:#242424;color:white;font-size:16px;outline:none}
+.search:focus{border-color:#ff8a24}
+main{max-width:1200px;margin:auto;padding:0 20px 50px}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0}
+.category{background:#1c1c1c;border:1px solid #333;border-radius:10px;padding:23px 10px;text-align:center;cursor:pointer}
+.category:hover,.category.active{border-color:#ff8a24;background:#292016}
+.category strong{display:block;color:#ff9a38;font-size:19px;margin-bottom:7px}
+.category small{color:#aaa}
+.section-title{font-size:23px;margin:35px 0 18px;border-left:4px solid #ff8a24;padding-left:12px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.filters button{background:#242424;color:white;border:1px solid #444;padding:10px 17px;border-radius:7px;cursor:pointer}
+.filters button.active,.filters button:hover{background:#ff8a24;color:#111;border-color:#ff8a24}
+.games{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.game{background:#1b1b1b;border:1px solid #333;border-radius:10px;overflow:hidden}
+.game img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#292929;display:block}
+.game-info{padding:13px}
+.game-info h3{font-size:16px;margin-bottom:9px}
+.tag{font-size:11px;color:#ffad55;background:#332518;padding:5px 8px;border-radius:4px;display:inline-block}
+.empty{grid-column:1/-1;text-align:center;padding:35px 15px;background:#1b1b1b;border-radius:10px;color:#aaa;line-height:1.8}
+footer{background:#191919;border-top:1px solid #333;padding:30px 20px;text-align:center;color:#aaa;line-height:2}
+footer strong{color:#ff8a24}
+@media(max-width:800px){.games{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:27px}}
+@media(max-width:420px){.categories{gap:8px}.category{padding:18px 5px}.category strong{font-size:16px}nav{gap:13px}}
+</style>
 </head>
-<body style="background-color: black; color: white; text-align: center; font-family: sans-serif; padding-top: 50px;">
-    <h1>Welcome to BilalXGamer!</h1>
-    <p>Retro Gaming Zone - ISO & Emulators</p>
-    <h2>Website Live Hai! 🎮</h2>
+<body>
+
+<header>
+<div class="top">
+<a class="logo" href="/">BILAL<span>XGAMER</span></a>
+<nav>
+<a href="/">Home</a>
+<a href="#categories">Categories</a>
+<a href="#latest">Latest Games</a>
+<a href="#about">About</a>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<h1>WELCOME TO <span>BILALXGAMER</span></h1>
+<p>HI GAMERS I AM BILAL RETRO GAMING EXPERT WELCOME TO BILALXGAMER MOD GAMING ZONE. Explore classic games, Android games and emulator guides.</p>
+<input class="search" id="search" type="search" placeholder="Search your favourite game...">
+</section>
+
+<main>
+<h2 class="section-title" id="categories">Browse Categories</h2>
+<div class="categories">
+<div class="category active" data-category="All">
+<strong>🎮 All Games</strong><small>Explore games</small>
+</div>
+<div class="category" data-category="PSP">
+<strong>🕹️ PSP Games</strong><small>PPSSPP Android & PC</small>
+</div>
+<div class="category" data-category="PS2">
+<strong>🎯 PS2 Games</strong><small>AetherSX2 & PCSX2</small>
+</div>
+<div class="category" data-category="Android">
+<strong>📱 Android Games</strong><small>Mobile gaming</small>
+</div>
+<div class="category" data-category="Guides">
+<strong>📚 Gaming Guides</strong><small>Tips & tutorials</small>
+</div>
+<div class="category" data-category="Emulators">
+<strong>⚙️ Emulators</strong><small>Play classic games</small>
+</div>
+</div>
+
+<h2 class="section-title" id="latest">Latest Games & Updates</h2>
+<div class="filters">
+<button class="active" data-filter="All">All</button>
+<button data-filter="PSP">PSP</button>
+<button data-filter="PS2">PS2</button>
+<button data-filter="Android">Android</button>
+</div>
+
+<div class="games" id="games">
+<div class="empty">🎮 Your gaming library is being prepared.<br>New game listings will appear here when the game database is connected.</div>
+</div>
+</main>
+
+<footer id="about">
+<strong>BILALXGAMER - MOD GAMING ZONE</strong><br>
+Retro Gaming • PSP • PS2 • Android<br>
+Gaming tutorials, emulator guides and game information.<br>
+© 2026 BILALXGAMER. All rights reserved.
+</footer>
+
+<script>
+const categories=document.querySelectorAll('.category');
+const filters=document.querySelectorAll('.filters button');
+const search=document.getElementById('search');
+const gamesBox=document.getElementById('games');
+let games=[];
+let activeCategory='All';
+
+function render(){
+const term=search.value.toLowerCase();
+const results=games.filter(g=>
+(activeCategory==='All'||g.category===activeCategory)&&
+(g.title||'').toLowerCase().includes(term)
+);
+if(!results.length){
+gamesBox.innerHTML='<div class="empty">🎮 No games found yet.<br>Game listings will appear here when available.</div>';
+return;
+}
+gamesBox.innerHTML=results.map(g=>`
+<article class="game">
+<img src="${g.image||''}" alt="" loading="lazy">
+<div class="game-info">
+<h3>${escapeHTML(g.title)}</h3>
+<span class="tag">${escapeHTML(g.category)}</span>
+</div>
+</article>`).join('');
+}
+function escapeHTML(value){
+return String(value||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+categories.forEach(el=>el.addEventListener('click',()=>{
+activeCategory=el.dataset.category;
+categories.forEach(c=>c.classList.remove('active'));
+el.classList.add('active');
+filters.forEach(b=>b.classList.toggle('active',b.dataset.filter===activeCategory));
+render();
+}));
+filters.forEach(el=>el.addEventListener('click',()=>{
+activeCategory=el.dataset.filter;
+filters.forEach(b=>b.classList.remove('active'));
+el.classList.add('active');
+categories.forEach(c=>c.classList.toggle('active',c.dataset.category===activeCategory));
+render();
+}));
+search.addEventListener('input',render);
+fetch('games.json')
+.then(r=>{if(!r.ok)throw new Error('Database not ready');return r.json()})
+.then(data=>{games=Array.isArray(data)?data:[];render()})
+.catch(()=>render());
+</script>
 </body>
 </html>
