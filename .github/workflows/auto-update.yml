@@ -25,7 +25,8 @@ jobs:
       - name: Fetch free game listings
         run: python scripts/update_games.py
       - name: Validate database
-        run: python -c "import json; d=json.load(open('games.json', encoding='utf-8')); assert isinstance(d,list); print(f'Valid catalog: {len(d)} games')"
+        run: |
+          python -c 'import json; d=json.load(open("games.json", encoding="utf-8")); assert isinstance(d,list); print(f"Valid catalog: {len(d)} games")'
       - name: Publish changes
         run: |
           if ! git diff --quiet -- games.json; then
