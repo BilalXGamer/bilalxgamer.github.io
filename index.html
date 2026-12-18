@@ -40,7 +40,7 @@ main{max-width:1200px;margin:auto;padding:0 20px 50px}
 .game-info{padding:13px}
 .game-info h3{font-size:16px;margin-bottom:9px}
 .tag{font-size:11px;color:#ffad55;background:#332518;padding:5px 8px;border-radius:4px;display:inline-block}
-.empty{grid-column:1/-1;text-align:center;padding:35px 15px;background:#1b1b1b;border-radius:10px;color:#aaa;line-height:1.8}
+.game-info p{color:#aaa;font-size:13px;line-height:1.5;margin:10px 0}.game-info .visit{display:inline-block;margin-top:10px;background:#ff8a24;color:#111;padding:9px 12px;border-radius:6px;font-size:12px;font-weight:bold}.empty{grid-column:1/-1;text-align:center;padding:35px 15px;background:#1b1b1b;border-radius:10px;color:#aaa;line-height:1.8}
 footer{background:#191919;border-top:1px solid #333;padding:30px 20px;text-align:center;color:#aaa;line-height:2}
 footer strong{color:#ff8a24}
 @media(max-width:800px){.games{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:27px}}
@@ -133,7 +133,7 @@ gamesBox.innerHTML=results.map(g=>`
 <img src="${g.image||''}" alt="" loading="lazy">
 <div class="game-info">
 <h3>${escapeHTML(g.title)}</h3>
-<span class="tag">${escapeHTML(g.category)}</span>
+<span class="tag">${escapeHTML(g.category)}</span><p>${escapeHTML(g.description||"")}</p>${g.download && /^https:\/\//i.test(g.download) ? `<a class="visit" href="${escapeHTML(g.download)}" target="_blank" rel="noopener noreferrer">OFFICIAL GAME PAGE ↗</a>` : ""}
 </div>
 </article>`).join('');
 }
