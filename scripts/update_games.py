@@ -20,7 +20,7 @@ def psp_games():
   if image.startswith("/"):image="https://store.ppsspp.org"+image
   page=clean(e.get("website-url"))
   if not page.startswith("https://"):page="https://www.ppsspp.org/"
-  out.append({"id":"ppsspp-"+re.sub(r"[^a-z0-9]+","-",str(e.get("file") or name).lower()),"title":name,"category":"PSP","image":image,"description":clean(loc.get("description"),350),"download":page,"source":"https://store.ppsspp.org/","emulator":"PPSSPP","updated":clean(e.get("last-updated") or e.get("version"))})
+  out.append({"id":"ppsspp-"+re.sub(r"[^a-z0-9]+","-",str(e.get("file") or name).lower()),"title":name,"category":"PSP","image":image,"cover":("https://store.ppsspp.org"+e.get("icon-url") if str(e.get("icon-url") or "").startswith("/") else e.get("icon-url") or image),"screenshots":[image] if image else [],"description":clean(loc.get("description"),350),"download":page,"source":"https://store.ppsspp.org/","emulator":"PPSSPP","updated":clean(e.get("last-updated") or e.get("version"))})
  return out
 def android_games():
  root=ET.fromstring(get(ITCH));out=[]
@@ -33,7 +33,7 @@ def android_games():
   if not image:
    m=re.search(r"<img[^>]+src=['\"]([^'\"]+)",desc,re.I)
    if m:image=unescape(m.group(1))
-  out.append({"id":"itch-android-"+re.sub(r"[^a-z0-9]+","-",name.lower()),"title":name,"category":"Android","image":image,"description":desc,"download":link,"source":"https://itch.io","emulator":"Android"})
+  out.append({"id":"itch-android-"+re.sub(r"[^a-z0-9]+","-",name.lower()),"title":name,"category":"Android","image":image,"cover":image,"screenshots":[],"description":desc,"download":link,"source":"https://itch.io","emulator":"Android"})
  return out
 def main():
  old=json.loads(DB.read_text(encoding="utf-8")) if DB.exists() else []
