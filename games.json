@@ -460,25 +460,6 @@
     "format": "ISO / CSO"
   },
   {
-    "id": "psp-god-of-war-chains-of-olympus",
-    "title": "God of War: Chains of Olympus",
-    "category": "PSP",
-    "image": "https://www.mobygames.com/game/33397/god-of-war-chains-of-olympus/cover/group-140342/cover-397620/",
-    "cover": "https://www.mobygames.com/game/33397/god-of-war-chains-of-olympus/cover/group-140342/cover-397620/",
-    "screenshots": [],
-    "description": "God of War: Chains of Olympus is a single-player action adventure made for PlayStation Portable. Play as Kratos in a story set before the original God of War, using combat, puzzles and platforming challenges. This is an information page; use your own legally created PSP backup with PPSSPP.",
-    "download": "https://www.mobygames.com/game/33397/god-of-war-chains-of-olympus/",
-    "downloadLabel": "GAME DETAILS / LEGAL COPY",
-    "source": "https://www.readyatdawn.com/game-list/god-of-war-chains-of-olympus.html",
-    "emulator": "PPSSPP",
-    "genre": "Action / Adventure",
-    "developer": "Ready At Dawn Studios",
-    "publisher": "Sony Computer Entertainment",
-    "release": "March 4, 2008",
-    "format": "UMD / ISO",
-    "catalogSource": "Curated"
-  },
-  {
     "id": "romspedia-god-of-war-ghost-of-sparta",
     "title": "God Of War - Ghost Of Sparta",
     "category": "PSP",
@@ -8684,21 +8665,6 @@
     "catalogSource": "Romspedia"
   },
   {
-    "id": "romspedia-pro-evolution-soccer-2009",
-    "title": "Pro Evolution Soccer 2009",
-    "category": "PSP",
-    "image": "https://static.romspedia.com/webp/roms/pro-evolution-soccer-2009-psp-cover.webp",
-    "cover": "https://static.romspedia.com/webp/roms/pro-evolution-soccer-2009-psp-cover.webp",
-    "screenshots": [],
-    "description": "Explore this PlayStation Portable game on BILALXGAMER. Check the original source page for its release information and game specifications. This listing is for game information and cover artwork; use your own legally created game backup with PPSSPP.",
-    "download": "https://www.romspedia.com/roms/playstation-portable/pro-evolution-soccer-2009",
-    "downloadLabel": "VIEW GAME DETAILS",
-    "source": "https://www.romspedia.com/roms/playstation-portable/pro-evolution-soccer-2009",
-    "emulator": "PPSSPP",
-    "format": "See original game details",
-    "catalogSource": "Romspedia"
-  },
-  {
     "id": "romspedia-split-second-velocity-europe",
     "title": "Split Second - Velocity (Europe)",
     "category": "PSP",
@@ -8709,6 +8675,21 @@
     "download": "https://www.romspedia.com/roms/playstation-portable/split-second-velocity-europe",
     "downloadLabel": "VIEW GAME DETAILS",
     "source": "https://www.romspedia.com/roms/playstation-portable/split-second-velocity-europe",
+    "emulator": "PPSSPP",
+    "format": "See original game details",
+    "catalogSource": "Romspedia"
+  },
+  {
+    "id": "romspedia-pro-evolution-soccer-2009",
+    "title": "Pro Evolution Soccer 2009",
+    "category": "PSP",
+    "image": "https://static.romspedia.com/webp/roms/pro-evolution-soccer-2009-psp-cover.webp",
+    "cover": "https://static.romspedia.com/webp/roms/pro-evolution-soccer-2009-psp-cover.webp",
+    "screenshots": [],
+    "description": "Explore this PlayStation Portable game on BILALXGAMER. Check the original source page for its release information and game specifications. This listing is for game information and cover artwork; use your own legally created game backup with PPSSPP.",
+    "download": "https://www.romspedia.com/roms/playstation-portable/pro-evolution-soccer-2009",
+    "downloadLabel": "VIEW GAME DETAILS",
+    "source": "https://www.romspedia.com/roms/playstation-portable/pro-evolution-soccer-2009",
     "emulator": "PPSSPP",
     "format": "See original game details",
     "catalogSource": "Romspedia"
@@ -12057,6 +12038,25 @@
     "emulator": "PPSSPP",
     "format": "See original game details",
     "catalogSource": "Romspedia"
+  },
+  {
+    "id": "psp-god-of-war-chains-of-olympus",
+    "title": "God of War: Chains of Olympus",
+    "category": "PSP",
+    "image": "https://static.romspedia.com/webp/roms/god-of-war-chains-of-olympus-psp-cover.webp",
+    "cover": "https://static.romspedia.com/webp/roms/god-of-war-chains-of-olympus-psp-cover.webp",
+    "screenshots": [],
+    "description": "God of War: Chains of Olympus is a single-player action adventure made for PlayStation Portable. Play as Kratos in a story set before the original God of War, using combat, puzzles and platforming challenges. This is an information page; use your own legally created PSP backup with PPSSPP.",
+    "download": "https://www.mobygames.com/game/33397/god-of-war-chains-of-olympus/",
+    "downloadLabel": "GAME DETAILS / LEGAL COPY",
+    "source": "https://www.readyatdawn.com/game-list/god-of-war-chains-of-olympus.html",
+    "emulator": "PPSSPP",
+    "genre": "Action / Adventure",
+    "developer": "Ready At Dawn Studios",
+    "publisher": "Sony Computer Entertainment",
+    "release": "March 4, 2008",
+    "format": "UMD / ISO",
+    "catalogSource": "Curated"
   },
   {
     "id": "itch-android-my-fianc-is-a-fiend-demo-free-visual-novel-windows-macos-linux-android-",
