@@ -10,39 +10,61 @@ ITCH="https://itch.io/games/free/platform-android.xml"
 ROMSPEDIA="https://www.romspedia.com/roms/playstation-portable"
 class RomspediaParser(HTMLParser):
  def __init__(self):
-  super().__init__();self.anchor=None;self.items=[]
+  super().__init__();self.urls=[];self.images=[];self.headings=[];self.in_h2=False;self.h2_text=""
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
-  if tag=="a" and a.get("href"):self.anchor={"url":a["href"],"text":"","image":"","alt":""}
-  elif tag=="img" and self.anchor is not None:
-   self.anchor["image"]=a.get("src") or a.get("data-src") or a.get("data-lazy-src") or ""
-   self.anchor["alt"]=a.get("alt") or a.get("title") or ""
-  elif tag=="source" and self.anchor is not None and not self.anchor.get("image"):
-   self.anchor["image"]=a.get("src") or a.get("data-src") or ""
+  if tag=="a" and a.get("href"):
+   u=a["href"]
+   if u.startswith("/"):u="https://www.romspedia.com"+u
+   if u.startswith("https://www.romspedia.com/roms/playstation-portable/") and not any(x in u for x in ("/page/","/download","/cheats")):
+    self.urls.append(u.split("#")[0])
+  if tag=="h2":self.in_h2=True;self.h2_text=""
+  if tag in ("img","source"):
+   for key in ("src","data-src","data-lazy-src","data-original","srcset","data-srcset"):
+    value=a.get(key,"")
+    if value:
+     for part in value.split(","):
+      u=part.strip().split(" ")[0]
+      if u.startswith("//"):u="https:"+u
+      if u.startswith("/") :u="https://www.romspedia.com"+u
+      if "static.romspedia.com/webp/roms/" in u and not any(x in u for x in ("-340x483","-280x398","-200x284","/thumbs/")):
+       self.images.append(u)
  def handle_data(self,data):
-  if self.anchor is not None:self.anchor["text"]+=data
+  if self.in_h2:self.h2_text+=data
  def handle_endtag(self,tag):
-  if tag=="a" and self.anchor is not None:
-   item=self.anchor;self.anchor=None;url=item.get("url","")
-   if "/roms/playstation-portable/" in url and "/page/" not in url and "/download" not in url:
-    if url.startswith("/"):url="https://www.romspedia.com"+url
-    title=clean(item.get("text") or item.get("alt"),140);image=item.get("image","")
-    if title and image:
-     if image.startswith("//"):image="https:"+image
-     elif image.startswith("/"):image="https://www.romspedia.com"+image
-     self.items.append({"title":title,"url":url,"image":image})
+  if tag=="h2":
+   title=clean(self.h2_text,140)
+   if title:self.headings.append(title)
+   self.in_h2=False
+ def records(self):
+  urls=list(dict.fromkeys(self.urls));images=list(dict.fromkeys(self.images))
+  out=[]
+  for i,url in enumerate(urls):
+   slug=url.rstrip("/").split("/")[-1]
+   title=re.sub(r"[-_]+"," ",slug)
+   title=re.sub(r"\b(game|rom|original)$","",title,flags=re.I).strip().title()
+   if i<len(self.headings):
+    candidate=self.headings[i]
+    # Prefer the visible heading when it substantially matches this URL slug.
+    from difflib import SequenceMatcher
+    if SequenceMatcher(None,re.sub(r"[^a-z0-9]","",candidate.lower()),re.sub(r"[^a-z0-9]","",slug.lower())).ratio()>=0.42:
+     title=candidate
+   image=images[i] if i<len(images) else ""
+   if title and image:out.append({"title":title,"url":url,"image":image})
+  return out
 def romspedia_games():
  out=[];seen=set()
  for page in range(1,17):
   url=ROMSPEDIA if page==1 else ROMSPEDIA+"/page/"+str(page)
   try:
    parser=RomspediaParser();parser.feed(get(url).decode("utf-8","replace"))
-   for item in parser.items:
+   for item in parser.records():
     key=item["url"].lower()
     if key in seen:continue
     seen.add(key);slug=re.sub(r"[^a-z0-9]+","-",item["title"].lower()).strip("-")
-    out.append({"id":"romspedia-"+slug,"title":item["title"],"category":"PSP","image":item["image"],"cover":item["image"],"screenshots":[],"description":"Explore this PlayStation Portable game on BILALXGAMER. View the original game details for release information and available specifications.","download":item["url"],"downloadLabel":"VIEW GAME DETAILS","source":item["url"],"emulator":"PPSSPP","format":"See original game details","catalogSource":"Romspedia"})
+    out.append({"id":"romspedia-"+slug,"title":item["title"],"category":"PSP","image":item["image"],"cover":item["image"],"screenshots":[],"description":"Explore this PlayStation Portable game on BILALXGAMER. Check the original source page for its release information and game specifications. This listing is for game information and cover artwork; use your own legally created game backup with PPSSPP.","download":item["url"],"downloadLabel":"VIEW GAME DETAILS","source":item["url"],"emulator":"PPSSPP","format":"See original game details","catalogSource":"Romspedia"})
   except Exception as e:print("Romspedia page",page,"skipped:",e)
+ print("Romspedia parser found",len(out),"game listings")
  return out
 
 def get(url):
@@ -82,6 +104,7 @@ def curated_games():
   {"id":"psp-nazi-zombies-portable","title":"Nazi Zombies: Portable","category":"PSP","image":"https://raw.githubusercontent.com/Speedy-away/whatsite/86d5e810db6b7f9240cf434f17c76514bb70b77e/assets/images/psp-more/nzportable.png","cover":"https://raw.githubusercontent.com/Speedy-away/whatsite/86d5e810db6b7f9240cf434f17c76514bb70b77e/assets/images/psp-more/nzportable.png","screenshots":[],"description":"Quake-derived standalone zombie survival homebrew for PSP. Extract the ZIP into PSP/GAME and preserve the included maps and data files.","download":"https://github.com/nzp-team/nzportable/releases/download/nightly/nzportable-psp.zip","downloadLabel":"DOWNLOAD PSP PACKAGE","source":"https://whatwhatboy.com/console/psp/games.html","emulator":"PPSSPP (homebrew-enabled PSP format)","genre":"Action / Survival","developer":"NZ:P team","version":"2.0.0-indev nightly snapshot","fileSize":"61.69 MiB ZIP (archived build)","format":"ZIP / EBOOT.PBP"},
   {"id":"psp-wagic","title":"Wagic, the Homebrew","category":"PSP","image":"https://raw.githubusercontent.com/Speedy-away/whatsite/86d5e810db6b7f9240cf434f17c76514bb70b77e/assets/images/merged-categories/optimized/asset-4e78e7c2eee59f52-960-v2.png","cover":"https://raw.githubusercontent.com/Speedy-away/whatsite/86d5e810db6b7f9240cf434f17c76514bb70b77e/assets/images/merged-categories/optimized/asset-4e78e7c2eee59f52-960-v2.png","screenshots":[],"description":"A customizable collectible card game engine with computer opponents. The PSP package includes the WTH/Res game resources; keep the WTH folder intact.","download":"https://github.com/WagicProject/wagic/releases/download/wagic-v0.25.5/WagicPSP-0255.zip","downloadLabel":"DOWNLOAD PSP PACKAGE","source":"https://whatwhatboy.com/console/psp/games.html","emulator":"PPSSPP (homebrew-enabled PSP format)","genre":"Card / Strategy","developer":"WagicProject contributors","version":"0.25.5","fileSize":"27.61 MiB ZIP","format":"ZIP / EBOOT.PBP"},
   {"id":"psp-crosscraft-classic","title":"CrossCraft Classic","category":"PSP","image":"https://raw.githubusercontent.com/Speedy-away/whatsite/86d5e810db6b7f9240cf434f17c76514bb70b77e/assets/images/merged-categories/optimized/asset-4a254e3ad60b9d52-960.jpg","cover":"https://raw.githubusercontent.com/Speedy-away/whatsite/86d5e810db6b7f9240cf434f17c76514bb70b77e/assets/images/merged-categories/optimized/asset-4a254e3ad60b9d52-960.jpg","screenshots":["https://dlhb.gamebrew.org/psphomebrew/crosscraftpsp3.png","https://dlhb.gamebrew.org/psphomebrew/crosscraftpsp4.png"],"description":"An independent implementation of Minecraft Classic creative building for PSP. Extract all included files into PSP/GAME/CrossCraft and preserve default.zip.","download":"https://github.com/CrossCraft/CrossCraft-Classic/releases/download/v1.3/CrossCraft-PSP.zip","downloadLabel":"DOWNLOAD PSP PACKAGE","source":"https://whatwhatboy.com/console/psp/games.html","emulator":"PPSSPP (homebrew-enabled PSP format)","genre":"Sandbox / Simulation","developer":"Cross Craft Team","version":"1.3","fileSize":"11.31 MiB ZIP","format":"ZIP / EBOOT.PBP","language":"English","release":"2022","postIntro":"Build a small block world wherever you take your PSP. CrossCraft Classic brings a recreation of Minecraft Classic v0.30 to the handheld, with a focus on creative building, saved worlds and multiplayer. It is an independent project and is not affiliated with Mojang or Microsoft.","features":["Explore procedurally generated classic-style worlds","Place and break blocks to shape your own builds","Save your worlds and return to your creations","Join supported multiplayer servers","Use customizable controls and the options menu"],"howToPlay":"Start by creating or opening a world. Move around the landscape, collect a view of the area, then place or break blocks to build your own structures. Save your world before leaving the game.","installSteps":["Download the CrossCraft PSP ZIP package from the official project release","Extract the ZIP file using ZArchiver","Keep the extracted game folder and its EBOOT.PBP together","Copy the folder into PSP/GAME on your device","Open PPSSPP and launch CrossCraft from the Games list"]},
+  {"id":"psp-god-of-war-chains-of-olympus","title":"God of War: Chains of Olympus","category":"PSP","image":"https://www.mobygames.com/game/33397/god-of-war-chains-of-olympus/cover/group-140342/cover-397620/","cover":"https://www.mobygames.com/game/33397/god-of-war-chains-of-olympus/cover/group-140342/cover-397620/","screenshots":[],"description":"God of War: Chains of Olympus is a single-player action adventure made for PlayStation Portable. Play as Kratos in a story set before the original God of War, using combat, puzzles and platforming challenges. This is an information page; use your own legally created PSP backup with PPSSPP.","download":"https://www.mobygames.com/game/33397/god-of-war-chains-of-olympus/","downloadLabel":"GAME DETAILS / LEGAL COPY","source":"https://www.readyatdawn.com/game-list/god-of-war-chains-of-olympus.html","emulator":"PPSSPP","genre":"Action / Adventure","developer":"Ready At Dawn Studios","publisher":"Sony Computer Entertainment","release":"March 4, 2008","format":"UMD / ISO","catalogSource":"Curated"},
   {"id":"psp-glitchy-psp","title":"Glitchy PSP","category":"PSP","image":"https://img.itch.zone/aW1nLzEwMzE4NTg2LnBuZw==/original/q7SMpR.png","cover":"https://img.itch.zone/aW1nLzEwMzE4NTg2LnBuZw==/original/q7SMpR.png","screenshots":["https://dlhb.gamebrew.org/psphomebrew/glitchypsp3.png","https://dlhb.gamebrew.org/psphomebrew/glitchypsp4.png","https://dlhb.gamebrew.org/psphomebrew/glitchypsp5.png","https://dlhb.gamebrew.org/psphomebrew/glitchypsp6.png","https://dlhb.gamebrew.org/psphomebrew/glitchypsp7.png","https://dlhb.gamebrew.org/psphomebrew/glitchypsp8.png"],"description":"A 2D PSP homebrew platform game. Help Glitchy escape an unfinished project, use glitch and debug powers, explore levels and overcome enemies.","download":"https://luigi2498.itch.io/glitchy-psp","downloadLabel":"DOWNLOAD ISO / CSO","source":"https://www.gamebrew.org/wiki/Glitchy_PSP","emulator":"PPSSPP","genre":"Platformer / Adventure","developer":"Andres Aguilar (luigi2498)","version":"0.10","fileSize":"CSO 10 MB / ISO 127 MB","release":"2022","format":"ISO / CSO"},
   {"id":"ps2-super-mario-war","title":"Super Mario War (PS2 Homebrew)","category":"PS2","image":"https://cdn.thegamesdb.net/images/original/boxart/front/40138-1.png","cover":"https://cdn.thegamesdb.net/images/original/boxart/front/40138-1.png","screenshots":["https://cdn.thegamesdb.net/images/medium/screenshot/40138-1.jpg","https://images.igdb.com/igdb/image/upload/t_1080p_2x/sc83k2.webp"],"description":"A fan-made multiplayer platform battle game ported to PS2. Stomp opponents to score points, play against CPU players and enjoy several game modes. The PS2 release is listed as a ready-to-run ISO homebrew build.","download":"https://www.psx-place.com/resources/super-mario-war.429/","downloadLabel":"GET PS2 ISO","source":"https://www.psx-place.com/resources/super-mario-war.429/","emulator":"AetherSX2 / PCSX2 / OPL","genre":"Action / Party","developer":"PS2 port by evilo; uploaded by kozarovv","version":"1.10r6 ISO","fileSize":"See source page","release":"2006 PS2 port","format":"ISO"}
  ]
