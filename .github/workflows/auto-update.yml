@@ -1,30 +1,33 @@
-
 name: BILALXGAMER Auto Updates
-
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '17 */6 * * *'
   workflow_dispatch:
-
 permissions:
   contents: write
-
+concurrency:
+  group: game-catalog-update
+  cancel-in-progress: false
 jobs:
-  check-games:
+  update-catalog:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Get Repository
-        uses: actions/checkout@v4
-
-      - name: Setup Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
-
-      - name: Check Games Database
+      - name: Fetch free game listings
+        run: python scripts/update_games.py
+      - name: Validate database
+        run: python -c "import json; d=json.load(open('games.json', encoding='utf-8')); assert isinstance(d,list); print(f'Valid catalog: {len(d)} games')"
+      - name: Publish changes
         run: |
-          python -c "import json; json.load(open('games.json')); print('Games database is valid!')"
-
-      - name: Automation Status
-        run: echo "BILALXGAMER scheduled check completed"
+          if ! git diff --quiet -- games.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add games.json
+            git commit -m "Auto-update game catalog"
+            git push
+          else
+            echo "No new listings."
+          fi
