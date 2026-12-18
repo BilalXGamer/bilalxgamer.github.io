@@ -8,7 +8,20 @@
     "download": "https://www.cavestory.org",
     "source": "https://store.ppsspp.org/",
     "emulator": "PPSSPP",
-    "updated": ""
+    "updated": "",
+    "cover": "https://store.ppsspp.org/icons/cavestory_icon0.png",
+    "screenshots": [
+      "https://dlhb.gamebrew.org/psphomebrew/cavestorypsp3.png",
+      "https://dlhb.gamebrew.org/psphomebrew/cavestorypsp4.png",
+      "https://dlhb.gamebrew.org/psphomebrew/cavestorypsp5.png"
+    ],
+    "genre": "Action Platformer",
+    "developer": "Studio Pixel",
+    "portBy": "ufo_z",
+    "version": "RC1",
+    "language": "English",
+    "fileSize": "1.8 MB",
+    "release": "PSP port: 2007"
   },
   {
     "id": "ppsspp-trigwars",
