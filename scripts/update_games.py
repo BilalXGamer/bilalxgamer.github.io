@@ -1,10 +1,50 @@
 import json,re,urllib.request,xml.etree.ElementTree as ET
 from html import unescape
+from html.parser import HTMLParser
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 DB=ROOT/"games.json"
 PSP="https://raw.githubusercontent.com/hrydgard/ppsspp-store/main/pub/index.json"
 ITCH="https://itch.io/games/free/platform-android.xml"
+
+ROMSPEDIA="https://www.romspedia.com/roms/playstation-portable"
+class RomspediaParser(HTMLParser):
+ def __init__(self):
+  super().__init__();self.anchor=None;self.items=[]
+ def handle_starttag(self,tag,attrs):
+  a=dict(attrs)
+  if tag=="a" and a.get("href"):self.anchor={"url":a["href"],"text":"","image":"","alt":""}
+  elif tag=="img" and self.anchor is not None:
+   self.anchor["image"]=a.get("src") or a.get("data-src") or a.get("data-lazy-src") or ""
+   self.anchor["alt"]=a.get("alt") or a.get("title") or ""
+  elif tag=="source" and self.anchor is not None and not self.anchor.get("image"):
+   self.anchor["image"]=a.get("src") or a.get("data-src") or ""
+ def handle_data(self,data):
+  if self.anchor is not None:self.anchor["text"]+=data
+ def handle_endtag(self,tag):
+  if tag=="a" and self.anchor is not None:
+   item=self.anchor;self.anchor=None;url=item.get("url","")
+   if "/roms/playstation-portable/" in url and "/page/" not in url and "/download" not in url:
+    if url.startswith("/"):url="https://www.romspedia.com"+url
+    title=clean(item.get("text") or item.get("alt"),140);image=item.get("image","")
+    if title and image:
+     if image.startswith("//"):image="https:"+image
+     elif image.startswith("/"):image="https://www.romspedia.com"+image
+     self.items.append({"title":title,"url":url,"image":image})
+def romspedia_games():
+ out=[];seen=set()
+ for page in range(1,17):
+  url=ROMSPEDIA if page==1 else ROMSPEDIA+"/page/"+str(page)
+  try:
+   parser=RomspediaParser();parser.feed(get(url).decode("utf-8","replace"))
+   for item in parser.items:
+    key=item["url"].lower()
+    if key in seen:continue
+    seen.add(key);slug=re.sub(r"[^a-z0-9]+","-",item["title"].lower()).strip("-")
+    out.append({"id":"romspedia-"+slug,"title":item["title"],"category":"PSP","image":item["image"],"cover":item["image"],"screenshots":[],"description":"Explore this PlayStation Portable game on BILALXGAMER. View the original game details for release information and available specifications.","download":item["url"],"downloadLabel":"VIEW GAME DETAILS","source":item["url"],"emulator":"PPSSPP","format":"See original game details","catalogSource":"Romspedia"})
+  except Exception as e:print("Romspedia page",page,"skipped:",e)
+ return out
+
 def get(url):
  r=urllib.request.Request(url,headers={"User-Agent":"BILALXGAMER-AutoCatalog/1.0"})
  with urllib.request.urlopen(r,timeout=30) as f:return f.read()
@@ -47,11 +87,17 @@ def curated_games():
  ]
 def main():
  old=json.loads(DB.read_text(encoding="utf-8")) if DB.exists() else []
- keep=[g for g in old if g.get("category")=="PS2" and not str(g.get("title","")).startswith("Example ")]
- p,a=psp_games(),android_games();p.extend(curated_games());seen=set();result=[]
+ keep=[g for g in old if (g.get("category")=="PS2" or (g.get("category")=="PSP" and not str(g.get("id","")).startswith("romspedia-"))) and not str(g.get("title","")).startswith("Example ")]
+ p,a=psp_games(),android_games();p.extend(curated_games());rp=romspedia_games()
+ existing={(g.get("category"),clean(g.get("title")).lower()) for g in keep+p}
+ added=0
+ for g in rp:
+  k=(g.get("category"),clean(g.get("title")).lower())
+  if k not in existing:keep.append(g);existing.add(k);added+=1
+ seen=set();result=[]
  for g in keep+p+a:
   k=(g.get("category"),clean(g.get("title")).lower())
   if k not in seen:seen.add(k);result.append(g)
  DB.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
- print(f"Catalog updated: {len(p)} PSP homebrew, {len(a)} free Android, {len(keep)} saved PS2.")
+ print(f"Catalog updated: {len(p)} PPSSPP/homebrew PSP, {added} new Romspedia PSP entries, {len(a)} free Android, existing catalog entries preserved.")
 if __name__=="__main__":main()
