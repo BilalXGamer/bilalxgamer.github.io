@@ -68,8 +68,19 @@ def romspedia_games():
  return out
 
 def get(url):
- r=urllib.request.Request(url,headers={"User-Agent":"BILALXGAMER-AutoCatalog/1.0"})
- with urllib.request.urlopen(r,timeout=30) as f:return f.read()
+ import time
+ headers={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36","Accept":"text/html,application/json,application/xml;q=0.9,*/*;q=0.8","Accept-Language":"en-US,en;q=0.9"}
+ last=None
+ for attempt in range(3):
+  try:
+   req=urllib.request.Request(url,headers=headers)
+   with urllib.request.urlopen(req,timeout=30) as response:return response.read()
+  except Exception as e:
+   last=e
+   code=getattr(e,"code",0)
+   if code not in (403,408,425,429,500,502,503,504) or attempt==2:raise
+   time.sleep(2*(attempt+1))
+ raise last
 def clean(v,n=500):return re.sub(r"\s+"," ",unescape(str(v or ""))).strip()[:n]
 def psp_games():
  data=json.loads(get(PSP).decode())
@@ -111,7 +122,11 @@ def curated_games():
 def main():
  old=json.loads(DB.read_text(encoding="utf-8")) if DB.exists() else []
  keep=[g for g in old if (g.get("category")=="PS2" or (g.get("category")=="PSP" and not str(g.get("id","")).startswith("romspedia-"))) and not str(g.get("title","")).startswith("Example ")]
- p,a=psp_games(),android_games();p.extend(curated_games());rp=romspedia_games()
+ try:p=psp_games()
+ except Exception as e:print("PPSSPP Store feed skipped:",e);p=[]
+ try:a=android_games()
+ except Exception as e:print("Android feed skipped:",e);a=[]
+ p.extend(curated_games());rp=romspedia_games()
  existing={(g.get("category"),clean(g.get("title")).lower()) for g in keep+p}
  added=0
  for g in rp:
