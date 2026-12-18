@@ -38,20 +38,34 @@ class RomspediaParser(HTMLParser):
    self.in_h2=False
  def records(self):
   urls=list(dict.fromkeys(self.urls));images=list(dict.fromkeys(self.images))
-  out=[]
+  def tokens(value):
+   words=re.findall(r"[a-z0-9]+",value.lower())
+   return set(w for w in words if w not in {"psp","cover","rom","game","original","thumb","the","a","an","and","of","for","v1","v2","v3"})
+  out=[];used=set()
   for i,url in enumerate(urls):
    slug=url.rstrip("/").split("/")[-1]
    title=re.sub(r"[-_]+"," ",slug)
-   title=re.sub(r"\b(game|rom|original)$","",title,flags=re.I).strip().title()
+   title=re.sub(r"\\b(game|rom|original)$","",title,flags=re.I).strip().title()
    if i<len(self.headings):
     candidate=self.headings[i]
-    # Prefer the visible heading when it substantially matches this URL slug.
     from difflib import SequenceMatcher
-    if SequenceMatcher(None,re.sub(r"[^a-z0-9]","",candidate.lower()),re.sub(r"[^a-z0-9]","",slug.lower())).ratio()>=0.42:
-     title=candidate
-   image=images[i] if i<len(images) else ""
+    if SequenceMatcher(None,re.sub(r"[^a-z0-9]","",candidate.lower()),re.sub(r"[^a-z0-9]","",slug.lower())).ratio()>=0.42:title=candidate
+   game_tokens=tokens(slug)
+   best="";best_score=0
+   from difflib import SequenceMatcher
+   for image in images:
+    if image in used:continue
+    stem=image.rsplit("/",1)[-1].rsplit(".",1)[0]
+    image_tokens=tokens(stem)
+    overlap=len(game_tokens & image_tokens)/max(1,len(game_tokens))
+    fuzzy=SequenceMatcher(None," ".join(sorted(game_tokens))," ".join(sorted(image_tokens))).ratio()
+    score=max(overlap,fuzzy*0.85)
+    if score>best_score:best,best_score=image,score
+   image=best if best_score>=0.48 else ""
+   if image:used.add(image)
    if title and image:out.append({"title":title,"url":url,"image":image})
   return out
+
 def romspedia_games():
  out=[];seen=set()
  for page in range(1,17):
