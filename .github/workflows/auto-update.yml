@@ -1,5 +1,11 @@
 name: BILALXGAMER Auto Updates
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/update_games.py'
+      - '.github/workflows/auto-update.yml'
+      - 'games.json'
   schedule:
     - cron: '17 */6 * * *'
   workflow_dispatch:
