@@ -38,7 +38,7 @@ main{max-width:1200px;margin:auto;padding:0 20px 50px}
 .game{background:#1b1b1b;border:1px solid #333;border-radius:10px;overflow:hidden}
 .game img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#292929;display:block}
 .game-info{padding:13px}
-.game-info h3{font-size:16px;margin-bottom:9px}
+.game-info h3{font-size:16px;margin-bottom:9px}.game-title{color:#fff}.game-title:hover{color:#ff9a38}.game-open{display:block}.visit.details{background:#333;color:#fff;margin-right:6px}
 .tag{font-size:11px;color:#ffad55;background:#332518;padding:5px 8px;border-radius:4px;display:inline-block}
 .game-info p{color:#aaa;font-size:13px;line-height:1.5;margin:10px 0}.game-info .visit{display:inline-block;margin-top:10px;background:#ff8a24;color:#111;padding:9px 12px;border-radius:6px;font-size:12px;font-weight:bold}.empty{grid-column:1/-1;text-align:center;padding:35px 15px;background:#1b1b1b;border-radius:10px;color:#aaa;line-height:1.8}
 footer{background:#191919;border-top:1px solid #333;padding:30px 20px;text-align:center;color:#aaa;line-height:2}
@@ -130,10 +130,12 @@ return;
 }
 gamesBox.innerHTML=results.map(g=>`
 <article class="game">
-<img src="${g.image||''}" alt="" loading="lazy">
+<a class="game-open" href="game.html?id=${encodeURIComponent(g.id)}" aria-label="View ${escapeHTML(g.title)} details"><img src="${g.image||''}" alt="${escapeHTML(g.title)}" loading="lazy"></a>
 <div class="game-info">
-<h3>${escapeHTML(g.title)}</h3>
-<span class="tag">${escapeHTML(g.category)}</span><p>${escapeHTML(g.description||"")}</p>${g.download && /^https:\/\//i.test(g.download) ? `<a class="visit" href="${escapeHTML(g.download)}" target="_blank" rel="noopener noreferrer">OFFICIAL GAME PAGE ↗</a>` : ""}
+<a class="game-title" href="game.html?id=${encodeURIComponent(g.id)}"><h3>${escapeHTML(g.title)}</h3></a>
+<span class="tag">${escapeHTML(g.category)}</span><p>${escapeHTML(g.description||"")}</p>
+<a class="visit details" href="game.html?id=${encodeURIComponent(g.id)}">VIEW GAME DETAILS</a>
+${g.download && /^https:\/\//i.test(g.download) ? `<a class="visit" href="${escapeHTML(g.download)}" target="_blank" rel="noopener noreferrer">OFFICIAL GAME PAGE ↗</a>` : ""}
 </div>
 </article>`).join('');
 }
