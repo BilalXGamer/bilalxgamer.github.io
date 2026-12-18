@@ -890,5 +890,41 @@
     "download": "https://xlaucifer.itch.io/remember",
     "source": "https://itch.io",
     "emulator": "Android"
+  },
+  {
+    "id": "psp-god-of-war-chains-of-olympus",
+    "title": "God of War: Chains of Olympus",
+    "category": "PSP",
+    "genre": "Action / Adventure",
+    "developer": "Ready At Dawn Studios",
+    "publisher": "Sony Computer Entertainment",
+    "release": "March 4, 2008",
+    "language": "Multiple languages (region dependent)",
+    "players": "1 Player",
+    "emulator": "PPSSPP (Android / PC)",
+    "format": "UMD / ISO",
+    "fileSize": "Varies by region",
+    "version": "Original PSP release",
+    "image": "https://www.mobygames.com/game/33397/god-of-war-chains-of-olympus/cover/group-140342/cover-397620/",
+    "cover": "https://www.mobygames.com/game/33397/god-of-war-chains-of-olympus/cover/group-140342/cover-397620/",
+    "screenshots": [],
+    "description": "Play as Kratos in a PSP adventure set during his service to the Gods of Olympus. When darkness spreads across the ancient world, Kratos faces creatures from Greek mythology and must choose between redemption and the fate of the world.",
+    "postIntro": "Before the events of the original God of War, Kratos is sent on a dangerous journey through a world swallowed by darkness. Chains of Olympus brings cinematic combat, mythological enemies and a story-driven adventure to PSP.",
+    "features": [
+      "Fast-paced third-person combat with Kratos and his chained blades",
+      "Explore locations inspired by Greek mythology, including the Underworld",
+      "Fight mythical creatures and face large boss battles",
+      "Use magic and combat abilities during challenging encounters",
+      "Solve environmental puzzles as the story unfolds"
+    ],
+    "installSteps": [
+      "Use a legitimate copy you own and create your personal PSP backup where permitted",
+      "If your personal backup is compressed, extract it with ZArchiver",
+      "Open PPSSPP and locate your personal ISO backup",
+      "Select the game in PPSSPP to start playing"
+    ],
+    "download": "https://www.mobygames.com/game/33397/god-of-war-chains-of-olympus/",
+    "downloadLabel": "GAME DETAILS / LEGAL COPY",
+    "source": "https://www.readyatdawn.com/game-list/god-of-war-chains-of-olympus.html"
   }
 ]
