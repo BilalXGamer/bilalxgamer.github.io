@@ -1,0 +1,30 @@
+
+name: BILALXGAMER Auto Updates
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check-games:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Get Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Check Games Database
+        run: |
+          python -c "import json; json.load(open('games.json')); print('Games database is valid!')"
+
+      - name: Automation Status
+        run: echo "BILALXGAMER scheduled check completed"
