@@ -1,0 +1,27 @@
+
+[
+  {
+    "title": "Example PSP Homebrew Game",
+    "category": "PSP",
+    "image": "https://placehold.co/600x400/202020/ff8a24?text=PSP+Game",
+    "description": "Example PSP homebrew game listing",
+    "download": "",
+    "emulator": "PPSSPP"
+  },
+  {
+    "title": "Example PS2 Homebrew Game",
+    "category": "PS2",
+    "image": "https://placehold.co/600x400/202020/ff8a24?text=PS2+Game",
+    "description": "Example PS2 homebrew game listing",
+    "download": "",
+    "emulator": "AetherSX2"
+  },
+  {
+    "title": "Example Android Game",
+    "category": "Android",
+    "image": "https://placehold.co/600x400/202020/ff8a24?text=Android+Game",
+    "description": "Example Android game listing",
+    "download": "",
+    "emulator": "Android"
+  }
+]
