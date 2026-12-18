@@ -135,7 +135,7 @@ gamesBox.innerHTML=results.map(g=>`
 <a class="game-title" href="game.html?id=${encodeURIComponent(g.id)}"><h3>${escapeHTML(g.title)}</h3></a>
 <span class="tag">${escapeHTML(g.category)}</span><p>${escapeHTML(g.description||"")}</p>
 <a class="visit details" href="game.html?id=${encodeURIComponent(g.id)}">VIEW GAME DETAILS</a>
-${g.download && /^https:\/\//i.test(g.download) ? `<a class="visit" href="${escapeHTML(g.download)}" target="_blank" rel="noopener noreferrer">OFFICIAL GAME PAGE ↗</a>` : ""}
+${g.download && /^https:\/\//i.test(g.download) ? `<a class="visit" href="${escapeHTML(g.download)}" target="_blank" rel="noopener noreferrer">${escapeHTML(g.downloadLabel||"OFFICIAL GAME PAGE")} ↗</a>` : ""}
 </div>
 </article>`).join('');
 }
