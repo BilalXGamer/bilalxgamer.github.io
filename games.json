@@ -1,5 +1,44 @@
 [
   {
+    "id": "psp-syphon-filter-dark-mirror",
+    "title": "Syphon Filter: Dark Mirror",
+    "category": "PSP",
+    "image": "https://static.romspedia.com/webp/roms/syphon-filter-dark-mirror-psp-cover.webp",
+    "cover": "https://static.romspedia.com/webp/roms/syphon-filter-dark-mirror-psp-cover.webp",
+    "screenshots": [],
+    "description": "Syphon Filter: Dark Mirror is a tactical third-person shooter for PSP. Play as Gabe Logan, complete covert missions, use stealth and precision aiming, and uncover the secret behind the Dark Mirror project.",
+    "postIntro": "Hi gamers! Syphon Filter: Dark Mirror brings Gabe Logan back for a tactical PSP action adventure. Sneak through dangerous locations, use high-tech equipment and take on missions where planning and accurate shooting matter.",
+    "download": "https://www.romspedia.com/roms/playstation-portable/syphon-filter-dark-mirror",
+    "downloadLabel": "VIEW GAME DETAILS",
+    "source": "https://www.mobygames.com/game/22121/syphon-filter-dark-mirror/",
+    "emulator": "PPSSPP",
+    "genre": "Third-Person Shooter / Stealth",
+    "developer": "Bend Studio (SCE Bend Studio)",
+    "publisher": "Sony Computer Entertainment",
+    "release": "March 14, 2006",
+    "format": "UMD / ISO",
+    "fileSize": "Not confirmed",
+    "language": "English",
+    "version": "USA v1.01",
+    "features": [
+      "Play as Gabe Logan in a single-player covert operations campaign",
+      "Use stealth, precision aiming and close-combat moves",
+      "Use advanced vision equipment and tactical gadgets",
+      "Take on enemies with a range of high-tech equipment",
+      "PSP multiplayer supports Ad Hoc and Infrastructure modes"
+    ],
+    "installSteps": [
+      "Use your own legally created PSP game backup",
+      "If your backup is compressed, extract it with ZArchiver",
+      "Keep the game in ISO format in your device storage",
+      "Open PPSSPP and browse to the game file",
+      "Select the game to start playing"
+    ],
+    "howToPlay": "Control Gabe Logan through tactical missions. Study the area, use cover and stealth when needed, and choose accurate shots and equipment to complete each objective.",
+    "catalogSource": "Curated",
+    "publishedAt": "2026-12-19"
+  },
+  {
     "id": "ps2-super-mario-war",
     "title": "Super Mario War (PS2 Homebrew)",
     "category": "PS2",
