@@ -1,5 +1,44 @@
 [
   {
+    "id": "psp-killzone-liberation",
+    "title": "Killzone: Liberation",
+    "category": "PSP",
+    "image": "https://static.romspedia.com/webp/roms/killzone-liberation-psp-cover.webp",
+    "cover": "https://static.romspedia.com/webp/roms/killzone-liberation-psp-cover.webp",
+    "screenshots": [],
+    "description": "Killzone: Liberation is a tactical action shooter for PlayStation Portable. Play as Templar in a campaign to rescue hostages from the Helghast. The game combines third-person combat with a tactical overview, mission objectives and multiplayer modes.",
+    "postIntro": "Hi gamers! Today we are looking at Killzone: Liberation, a PSP action shooter that brings the Killzone universe to a handheld adventure. Lead Templar through dangerous missions, fight the Helghast and use tactical commands to plan your next move.",
+    "download": "https://www.romspedia.com/roms/playstation-portable/killzone-liberation",
+    "downloadLabel": "VIEW GAME DETAILS",
+    "source": "https://www.igdb.com/games/killzone-liberation/presskit",
+    "emulator": "PPSSPP",
+    "genre": "Action / Shooter",
+    "developer": "Guerrilla Games",
+    "publisher": "Sony Computer Entertainment",
+    "release": "October 31, 2006",
+    "format": "UMD / ISO",
+    "fileSize": "Not confirmed",
+    "language": "English, French, German, Spanish, Italian, Dutch, Polish and Russian (USA listing)",
+    "version": "USA",
+    "features": [
+      "Play as Templar in a single-player campaign against the Helghast",
+      "Use a third-person camera and tactical overview to plan encounters",
+      "Give commands to an AI teammate during selected missions",
+      "Take on mission objectives such as rescuing hostages and sabotaging enemy positions",
+      "Supports PSP Ad Hoc multiplayer with co-op and competitive modes for up to six players"
+    ],
+    "howToPlay": "Move through each mission, use cover and weapons to deal with Helghast forces, and switch to the tactical overview when you need to plan your approach. Follow the mission objectives and use teammate commands where available.",
+    "installSteps": [
+      "Use your own legally created PSP game backup",
+      "If the backup is compressed, extract it with ZArchiver",
+      "Keep the extracted game file in ISO format",
+      "Open PPSSPP and browse to the folder containing your game",
+      "Tap Killzone: Liberation to start playing"
+    ],
+    "catalogSource": "Curated",
+    "publishedAt": "2026-12-19"
+  },
+  {
     "id": "psp-syphon-filter-dark-mirror",
     "title": "Syphon Filter: Dark Mirror",
     "category": "PSP",
