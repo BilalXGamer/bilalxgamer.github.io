@@ -45,8 +45,8 @@
     "image": "https://static.romspedia.com/webp/roms/syphon-filter-dark-mirror-psp-cover.webp",
     "cover": "https://static.romspedia.com/webp/roms/syphon-filter-dark-mirror-psp-cover.webp",
     "screenshots": [],
-    "description": "Syphon Filter: Dark Mirror is a tactical third-person shooter for PSP. Play as Gabe Logan, complete covert missions, use stealth and precision aiming, and uncover the secret behind the Dark Mirror project.",
-    "postIntro": "Hi gamers! Syphon Filter: Dark Mirror brings Gabe Logan back for a tactical PSP action adventure. Sneak through dangerous locations, use high-tech equipment and take on missions where planning and accurate shooting matter.",
+    "description": "Syphon Filter: Dark Mirror is an action shooter for PSP and the fifth game in the Syphon Filter series. The story follows agents of the government agency Precision Strike, including Gabe Logan, as they investigate the Dark Mirror project. Gameplay combines shooting, stealth, melee combat and mission-based objectives.",
+    "postIntro": "Hi gamers! Syphon Filter: Dark Mirror is the fifth entry in the Syphon Filter series. You play as agents of Precision Strike, including Gabe Logan, while investigating the Dark Mirror project. The game offers a story campaign, mission challenges and several multiplayer modes.",
     "download": "https://www.romspedia.com/roms/playstation-portable/syphon-filter-dark-mirror",
     "downloadLabel": "VIEW GAME DETAILS",
     "source": "https://www.mobygames.com/game/22121/syphon-filter-dark-mirror/",
@@ -60,11 +60,17 @@
     "language": "English",
     "version": "USA v1.01",
     "features": [
-      "Play as Gabe Logan in a single-player covert operations campaign",
-      "Use stealth, precision aiming and close-combat moves",
-      "Use advanced vision equipment and tactical gadgets",
-      "Take on enemies with a range of high-tech equipment",
-      "PSP multiplayer supports Ad Hoc and Infrastructure modes"
+      "Story campaign featuring multiple Precision Strike agents, including Gabe Logan",
+      "Seven story episodes, each divided into several mission parts",
+      "Choose between stealth approaches and direct combat, with crouching and cover",
+      "Use target lock or manual precision aiming during gunfights",
+      "Special MB-150 rifle darts include taser, gas and explosive types",
+      "Vision equipment includes night vision, thermal vision and an energy sensor",
+      "Close-combat options include hand-to-hand moves and contextual knife attacks",
+      "Find hidden evidence to unlock bonus files, concept art, audio and videos",
+      "Replay missions to improve Agency Ratings and unlock weapons, missions and abilities",
+      "Four multiplayer types: Objective, Team Deathmatch, Deathmatch and Rogue Agent",
+      "PSP multiplayer supports Ad Hoc and Infrastructure connectivity; online service availability may vary"
     ],
     "installSteps": [
       "Use your own legally created PSP game backup",
@@ -73,7 +79,7 @@
       "Open PPSSPP and browse to the game file",
       "Select the game to start playing"
     ],
-    "howToPlay": "Control Gabe Logan through tactical missions. Study the area, use cover and stealth when needed, and choose accurate shots and equipment to complete each objective.",
+    "howToPlay": "Complete the story missions by reaching each objective. Use the radar to track enemies and objective items, switch between weapons and gadgets, and decide when to use stealth, cover or direct combat. Search mission areas for hidden evidence and replay missions to improve your Agency Ratings.",
     "catalogSource": "Curated",
     "publishedAt": "2026-12-19"
   },
