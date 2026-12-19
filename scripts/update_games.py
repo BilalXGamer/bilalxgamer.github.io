@@ -215,7 +215,8 @@ def main():
  added=0
  for g in rp:
   k=(g.get("category"),clean(g.get("title")).lower())
-  if k not in existing:keep.append(g);existing.add(k);added+=1
+  if k not in existing and added<2:
+   keep.append(g);existing.add(k);added+=1
  seen=set();result=[]
  for g in keep+p+a:
   k=(g.get("category"),clean(g.get("title")).lower())
