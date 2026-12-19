@@ -73,11 +73,11 @@
       "PSP multiplayer supports Ad Hoc and Infrastructure connectivity; online service availability may vary"
     ],
     "installSteps": [
-      "Use your own legally created PSP game backup",
-      "If your backup is compressed, extract it with ZArchiver",
-      "Keep the game in ISO format in your device storage",
-      "Open PPSSPP and browse to the game file",
-      "Select the game to start playing"
+      "Use a PSP game backup that you are legally allowed to use.",
+      "If the backup is inside a ZIP or 7Z archive, extract the archive with ZArchiver. Do not extract the ISO or CSO file itself.",
+      "Save the ISO or CSO file in your phone storage. You can keep it in the PSP/ISO folder.",
+      "Open PPSSPP, tap Games, and browse to the folder where you saved the game.",
+      "Tap the Syphon Filter: Dark Mirror game cover in PPSSPP to start playing."
     ],
     "howToPlay": "Complete the story missions by reaching each objective. Use the radar to track enemies and objective items, switch between weapons and gadgets, and decide when to use stealth, cover or direct combat. Search mission areas for hidden evidence and replay missions to improve your Agency Ratings.",
     "catalogSource": "Curated",
