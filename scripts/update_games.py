@@ -66,6 +66,76 @@ class RomspediaParser(HTMLParser):
    if title and image:out.append({"title":title,"url":url,"image":image})
   return out
 
+
+class DetailParser(HTMLParser):
+ def __init__(self):
+  super().__init__();self.in_article=False;self.in_p=False;self.in_heading=False;self.current="";self.paragraphs=[];self.headings=[];self.images=[]
+ def handle_starttag(self,tag,attrs):
+  a=dict(attrs)
+  if tag=="article":self.in_article=True
+  if self.in_article and tag in ("p","h2","h3"):
+   self.current="";self.in_p=(tag=="p");self.in_heading=(tag in ("h2","h3"))
+  if self.in_article and tag=="img":
+   u=a.get("data-src") or a.get("src") or ""
+   if u.startswith("//"):u="https:"+u
+   if u.startswith("https://") and "static.romspedia.com" not in u and not any(x in u for x in ("logo","spinner")):self.images.append(u)
+ def handle_data(self,data):
+  if self.in_article and (self.in_p or self.in_heading):self.current+=" "+data
+ def handle_endtag(self,tag):
+  if tag=="p" and self.in_p:
+   v=clean(self.current,1200)
+   if len(v)>45:self.paragraphs.append(v)
+   self.in_p=False
+  if tag in ("h2","h3") and self.in_heading:
+   v=clean(self.current,160)
+   if v:self.headings.append(v)
+   self.in_heading=False
+  if tag=="article":self.in_article=False
+def enrich_romspedia(g):
+ url=g.get("source") or g.get("download","")
+ if "romspedia.com/roms/playstation-portable/" not in url:return False
+ try:
+  parser=DetailParser();parser.feed(get(url).decode("utf-8","replace"))
+  ps=parser.paragraphs
+  if not ps:return False
+  # Keep only source-written factual prose; avoid generic site boilerplate.
+  useful=[p for p in ps if not any(x in p.lower() for x in ("download the rom","download the iso","free download of","on this page"))]
+  if not useful:useful=ps
+  intro=" ".join(useful[:2])[:480]
+  if len(intro)<100:intro=" ".join(useful[:3])[:480]
+  g["postIntro"]=intro
+  g["description"]=" ".join(useful[:3])[:850]
+  gameplay=[]
+  active=False
+  for heading in parser.headings:
+   if "gameplay" in heading.lower():active=True
+  # Article text is retained as short, source-grounded feature points.
+  for p in useful:
+   low=p.lower()
+   if any(k in low for k in ("gameplay","player","players","combat","mission","multiplayer","mode","explore","storyline")) and len(p)>70:
+    gameplay.append(p[:260])
+   if len(gameplay)>=4:break
+  if gameplay:g["features"]=gameplay
+  text_all=" ".join(ps)
+  genre_map=[("Action / Adventure",("action-adventure","action adventure")),("Action",("action genre","action-packed")),("Racing",("racing game","racing genre")),("Sports",("sports game","sports genre")),("Role-Playing",("role-playing","role playing","rpg")),("Puzzle",("puzzle game","puzzle genre")),("Platformer",("platform game","platformer"))]
+  for genre,terms in genre_map:
+   if any(t in text_all.lower() for t in terms):g["genre"]=genre;break
+  m=re.search(r"(?:released|release(?:d)?|launch(?:ed)?|introduced)[^.\n]{0,90}?\b((?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{4})",text_all,re.I)
+  if m:g["release"]=m.group(1)
+  # Romspedia's pages inspected so far do not provide gameplay screenshots in article content.
+  g["detailEnriched"]=True
+  g["detailSource"]=url
+  return True
+ except Exception as e:
+  print("Romspedia detail skipped:",g.get("title"),e);return False
+
+def enrich_pending(entries,limit=20):
+ pending=[g for g in entries if g.get("catalogSource")=="Romspedia" and not g.get("detailEnriched")]
+ done=0
+ for g in pending[:limit]:
+  if enrich_romspedia(g):done+=1
+ print(f"Romspedia detail enrichment: {done} completed this run; {max(0,len(pending)-limit)} remain in queue.")
+
 def romspedia_games():
  out=[];seen=set()
  for page in range(1,17):
@@ -150,6 +220,7 @@ def main():
  for g in keep+p+a:
   k=(g.get("category"),clean(g.get("title")).lower())
   if k not in seen:seen.add(k);result.append(g)
+ enrich_pending(result,20)
  DB.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  print(f"Catalog updated: {len(p)} PPSSPP/homebrew PSP, {added} new Romspedia PSP entries, {len(a)} free Android, existing catalog entries preserved.")
 if __name__=="__main__":main()
