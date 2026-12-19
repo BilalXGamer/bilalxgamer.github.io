@@ -129,7 +129,7 @@ def enrich_romspedia(g):
  except Exception as e:
   print("Romspedia detail skipped:",g.get("title"),e);return False
 
-def enrich_pending(entries,limit=20):
+def enrich_pending(entries,limit=30):
  pending=[g for g in entries if g.get("catalogSource")=="Romspedia" and not g.get("detailEnriched")]
  done=0
  for g in pending[:limit]:
@@ -220,7 +220,7 @@ def main():
  for g in keep+p+a:
   k=(g.get("category"),clean(g.get("title")).lower())
   if k not in seen:seen.add(k);result.append(g)
- enrich_pending(result,20)
+ enrich_pending(result,30)
  DB.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  print(f"Catalog updated: {len(p)} PPSSPP/homebrew PSP, {added} new Romspedia PSP entries, {len(a)} free Android, existing catalog entries preserved.")
 if __name__=="__main__":main()
