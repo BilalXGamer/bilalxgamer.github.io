@@ -12330,6 +12330,36 @@
     "catalogSource": "Romspedia"
   },
   {
+    "id": "romspedia-ghost-in-the-shell-stand-alone-complex",
+    "title": "Ghost In The Shell Stand Alone Complex",
+    "category": "PSP",
+    "image": "https://static.romspedia.com/webp/roms/ghost-in-the-shell-stand-alone-complex-psp-cover.webp",
+    "cover": "https://static.romspedia.com/webp/roms/ghost-in-the-shell-stand-alone-complex-psp-cover.webp",
+    "screenshots": [],
+    "description": "Explore this PlayStation Portable game on BILALXGAMER. Check the original source page for its release information and game specifications. This listing is for game information and cover artwork; use your own legally created game backup with PPSSPP.",
+    "download": "https://www.romspedia.com/roms/playstation-portable/ghost-in-the-shell-stand-alone-complex",
+    "downloadLabel": "VIEW GAME DETAILS",
+    "source": "https://www.romspedia.com/roms/playstation-portable/ghost-in-the-shell-stand-alone-complex",
+    "emulator": "PPSSPP",
+    "format": "See original game details",
+    "catalogSource": "Romspedia"
+  },
+  {
+    "id": "romspedia-bakugan-battle-brawlers-defenders-of-the-core-e",
+    "title": "Bakugan Battle Brawlers Defenders Of The Core E",
+    "category": "PSP",
+    "image": "https://static.romspedia.com/webp/roms/bakugan-battle-brawlers-defenders-of-the-core-psp-cover-europe.webp",
+    "cover": "https://static.romspedia.com/webp/roms/bakugan-battle-brawlers-defenders-of-the-core-psp-cover-europe.webp",
+    "screenshots": [],
+    "description": "Explore this PlayStation Portable game on BILALXGAMER. Check the original source page for its release information and game specifications. This listing is for game information and cover artwork; use your own legally created game backup with PPSSPP.",
+    "download": "https://www.romspedia.com/roms/playstation-portable/bakugan-battle-brawlers-defenders-of-the-core-e",
+    "downloadLabel": "VIEW GAME DETAILS",
+    "source": "https://www.romspedia.com/roms/playstation-portable/bakugan-battle-brawlers-defenders-of-the-core-e",
+    "emulator": "PPSSPP",
+    "format": "See original game details",
+    "catalogSource": "Romspedia"
+  },
+  {
     "id": "psp-god-of-war-chains-of-olympus",
     "title": "God of War: Chains of Olympus",
     "category": "PSP",
@@ -12361,18 +12391,6 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android-one-thousand-acts-of-decency-free-visual-novel-windows-macos-linux-android-",
-    "title": "One Thousand Acts of Decency [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzE2OTk1MDcwLnBuZw==/315x250%23c/iNH3tQ.png",
-    "cover": "https://img.itch.zone/aW1nLzE2OTk1MDcwLnBuZw==/315x250%23c/iNH3tQ.png",
-    "screenshots": [],
-    "description": "Trapped in a Dome with eight hours to catch a killer <img alt=\"One Thousand Acts of Decency\" src=\"https://img.itch.zone/aW1nLzE2OTk1MDcwLnBuZw==/315x250%23c/iNH3tQ.png\"/>",
-    "download": "https://domedev.itch.io/one-thousand-acts-of-decency",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
     "id": "itch-android-the-freak-circus-free-visual-novel-windows-macos-linux-android-",
     "title": "The Freak Circus [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
@@ -12381,18 +12399,6 @@
     "screenshots": [],
     "description": "18+ Yandere <img alt=\"The Freak Circus\" src=\"https://img.itch.zone/aW1nLzIxNjQxODI1LnBuZw==/315x250%23c/LC5bpl.png\"/>",
     "download": "https://garula.itch.io/the-freak-circus",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
-    "id": "itch-android-while-the-lights-are-on-free-visual-novel-windows-macos-linux-android-",
-    "title": "While the Lights Are On [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzM0Mzk0MDA0LmpwZw==/315x250%23c/Tz%2B8N3.jpg",
-    "cover": "https://img.itch.zone/aW1nLzM0Mzk0MDA0LmpwZw==/315x250%23c/Tz%2B8N3.jpg",
-    "screenshots": [],
-    "description": "You're back at your grandpa's farm, but this time, Silas is no longer the friend you can't remember-he's your boyfriend! <img alt=\"While the Lights Are On\" src=\"https://img.itch.zone/aW1nLzM0Mzk0MDA0LmpwZw==/315x250%23c/Tz%2B8N3.jpg\"/>",
-    "download": "https://oniray.itch.io/while-the-lights-are-on",
     "source": "https://itch.io",
     "emulator": "Android"
   },
@@ -12409,6 +12415,18 @@
     "emulator": "Android"
   },
   {
+    "id": "itch-android-while-the-lights-are-on-free-visual-novel-windows-macos-linux-android-",
+    "title": "While the Lights Are On [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzM0Mzk0MDA0LmpwZw==/315x250%23c/Tz%2B8N3.jpg",
+    "cover": "https://img.itch.zone/aW1nLzM0Mzk0MDA0LmpwZw==/315x250%23c/Tz%2B8N3.jpg",
+    "screenshots": [],
+    "description": "You're back at your grandpa's farm, but this time, Silas is no longer the friend you can't remember-he's your boyfriend! <img alt=\"While the Lights Are On\" src=\"https://img.itch.zone/aW1nLzM0Mzk0MDA0LmpwZw==/315x250%23c/Tz%2B8N3.jpg\"/>",
+    "download": "https://oniray.itch.io/while-the-lights-are-on",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
     "id": "itch-android-error143-free-visual-novel-windows-macos-linux-android-",
     "title": "ERROR143 [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
@@ -12421,6 +12439,18 @@
     "emulator": "Android"
   },
   {
+    "id": "itch-android-one-thousand-acts-of-decency-free-visual-novel-windows-macos-linux-android-",
+    "title": "One Thousand Acts of Decency [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzE2OTk1MDcwLnBuZw==/315x250%23c/iNH3tQ.png",
+    "cover": "https://img.itch.zone/aW1nLzE2OTk1MDcwLnBuZw==/315x250%23c/iNH3tQ.png",
+    "screenshots": [],
+    "description": "Trapped in a Dome with eight hours to catch a killer <img alt=\"One Thousand Acts of Decency\" src=\"https://img.itch.zone/aW1nLzE2OTk1MDcwLnBuZw==/315x250%23c/iNH3tQ.png\"/>",
+    "download": "https://domedev.itch.io/one-thousand-acts-of-decency",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
     "id": "itch-android-insomnia-free-visual-novel-windows-macos-android-",
     "title": "Insomnia [Free] [Visual Novel] [Windows] [macOS] [Android]",
     "category": "Android",
@@ -12429,18 +12459,6 @@
     "screenshots": [],
     "description": "Jeff the Killer: Every nightmare has an origin. <img alt=\"Insomnia\" src=\"https://img.itch.zone/aW1nLzI5MjY1Mjc3LnBuZw==/315x250%23c/QLnjwu.png\"/>",
     "download": "https://mcryxstudios.itch.io/insomnia-jeff-the-killer",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
-    "id": "itch-android-sinner-maker-demo-free-android-",
-    "title": "Sinner Maker (demo) [Free] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzI1NTI3NTE2LnBuZw==/315x250%23c/wOAKnw.png",
-    "cover": "https://img.itch.zone/aW1nLzI1NTI3NTE2LnBuZw==/315x250%23c/wOAKnw.png",
-    "screenshots": [],
-    "description": "A mii maker inspired character creator with religious theme <img alt=\"Sinner Maker (demo)\" src=\"https://img.itch.zone/aW1nLzI1NTI3NTE2LnBuZw==/315x250%23c/wOAKnw.png\"/>",
-    "download": "https://sm-pantokrator.itch.io/sinner-maker",
     "source": "https://itch.io",
     "emulator": "Android"
   },
@@ -12493,6 +12511,30 @@
     "emulator": "Android"
   },
   {
+    "id": "itch-android-sinner-maker-demo-free-android-",
+    "title": "Sinner Maker (demo) [Free] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzI1NTI3NTE2LnBuZw==/315x250%23c/wOAKnw.png",
+    "cover": "https://img.itch.zone/aW1nLzI1NTI3NTE2LnBuZw==/315x250%23c/wOAKnw.png",
+    "screenshots": [],
+    "description": "A mii maker inspired character creator with religious theme <img alt=\"Sinner Maker (demo)\" src=\"https://img.itch.zone/aW1nLzI1NTI3NTE2LnBuZw==/315x250%23c/wOAKnw.png\"/>",
+    "download": "https://sm-pantokrator.itch.io/sinner-maker",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
+    "id": "itch-android-the-puppet-complex-free-visual-novel-windows-macos-linux-android-",
+    "title": "The Puppet Complex [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzMzNzM3OTYxLnBuZw==/315x250%23c/gGwmb0.png",
+    "cover": "https://img.itch.zone/aW1nLzMzNzM3OTYxLnBuZw==/315x250%23c/gGwmb0.png",
+    "screenshots": [],
+    "description": "Yandere Demons <img alt=\"The Puppet Complex\" src=\"https://img.itch.zone/aW1nLzMzNzM3OTYxLnBuZw==/315x250%23c/gGwmb0.png\"/>",
+    "download": "https://tofubis.itch.io/the-puppet-complex",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
     "id": "itch-android-my-fianc-is-a-fiend-demo-free-visual-novel-windows-macos-linux-android-",
     "title": "My Fiancé is a Fiend [DEMO] [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
@@ -12505,30 +12547,6 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android-obsession-free-visual-novel-windows-macos-android-",
-    "title": "Obsession [Free] [Visual Novel] [Windows] [macOS] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzI4OTQ1MDY5LmpwZw==/315x250%23c/7hxD2D.jpg",
-    "cover": "https://img.itch.zone/aW1nLzI4OTQ1MDY5LmpwZw==/315x250%23c/7hxD2D.jpg",
-    "screenshots": [],
-    "description": "Obsession is a visual novel or dating sim where you will make some Creepypastas fall in love with you <img alt=\"Obsession\" src=\"https://img.itch.zone/aW1nLzI4OTQ1MDY5LmpwZw==/315x250%23c/7hxD2D.jpg\"/>",
-    "download": "https://selyk-alien.itch.io/obsession",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
-    "id": "itch-android-neo-forge-mtg-commander-vs-ai-free-card-game-windows-macos-linux-android-",
-    "title": "Neo Forge: MTG Commander vs AI [Free] [Card Game] [Windows] [macOS] [Linux] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzMwOTg2NTg1LmdpZg==/original/U7JpR0.gif",
-    "cover": "https://img.itch.zone/aW1nLzMwOTg2NTg1LmdpZg==/original/U7JpR0.gif",
-    "screenshots": [],
-    "description": "Play Magic: The Gathering vs AI: Commander/EDH, Horde mode, Draft and a roguelite, on PC and Android. Free, offline. <img alt=\"Neo Forge: MTG Commander vs AI\" src=\"https://img.itch.zone/aW1nLzMwOTg2NTg1LmdpZg==/original/U7JpR0.gif\"/>",
-    "download": "https://dokkodolabs.itch.io/neo-forge",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
     "id": "itch-android-looking-for-you-free-visual-novel-windows-android-",
     "title": "Looking For You [Free] [Visual Novel] [Windows] [Android]",
     "category": "Android",
@@ -12537,6 +12555,18 @@
     "screenshots": [],
     "description": "¿Femboy, Otaku o Emo? Uno de ellos sabe dónde está tu hermana. <img alt=\"Looking For You\" src=\"https://img.itch.zone/aW1nLzIyMjgxNDcyLnBuZw==/315x250%23c/oqo88Q.png\"/>",
     "download": "https://mir-visual.itch.io/looking-for-you",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
+    "id": "itch-android-obsession-free-visual-novel-windows-macos-android-",
+    "title": "Obsession [Free] [Visual Novel] [Windows] [macOS] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzI4OTQ1MDY5LmpwZw==/315x250%23c/7hxD2D.jpg",
+    "cover": "https://img.itch.zone/aW1nLzI4OTQ1MDY5LmpwZw==/315x250%23c/7hxD2D.jpg",
+    "screenshots": [],
+    "description": "Obsession is a visual novel or dating sim where you will make some Creepypastas fall in love with you <img alt=\"Obsession\" src=\"https://img.itch.zone/aW1nLzI4OTQ1MDY5LmpwZw==/315x250%23c/7hxD2D.jpg\"/>",
+    "download": "https://selyk-alien.itch.io/obsession",
     "source": "https://itch.io",
     "emulator": "Android"
   },
@@ -12565,6 +12595,18 @@
     "emulator": "Android"
   },
   {
+    "id": "itch-android-toki-c64-remastered-free-platformer-windows-macos-linux-android-",
+    "title": "Toki C64 Remastered [Free] [Platformer] [Windows] [macOS] [Linux] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzM0NzAyMzQxLnBuZw==/315x250%23c/gpDp%2Fs.png",
+    "cover": "https://img.itch.zone/aW1nLzM0NzAyMzQxLnBuZw==/315x250%23c/gpDp%2Fs.png",
+    "screenshots": [],
+    "description": "A radical remaster of Toki for the Commodore 64 (Ocean, 1991): better looking, better playing and a lot more fun! <img alt=\"Toki C64 Remastered\" src=\"https://img.itch.zone/aW1nLzM0NzAyMzQxLnBuZw==/315x250%23c/gpDp%2Fs.png\"/>",
+    "download": "https://daves-retro-forge.itch.io/toki-c64-remastered",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
     "id": "itch-android-our-life-now-forever-free-visual-novel-windows-macos-linux-android-",
     "title": "Our Life: Now & Forever [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
@@ -12573,18 +12615,6 @@
     "screenshots": [],
     "description": "A paper airplane, two new neighbors, four autumns, and a one of a kind life. <img alt=\"Our Life: Now & Forever\" src=\"https://img.itch.zone/aW1nLzMwODQ4MzcxLnBuZw==/315x250%23c/07XN3c.png\"/>",
     "download": "https://gbpatch.itch.io/our-life-nf",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
-    "id": "itch-android-the-puppet-complex-free-visual-novel-windows-macos-linux-android-",
-    "title": "The Puppet Complex [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzMzNzM3OTYxLnBuZw==/315x250%23c/gGwmb0.png",
-    "cover": "https://img.itch.zone/aW1nLzMzNzM3OTYxLnBuZw==/315x250%23c/gGwmb0.png",
-    "screenshots": [],
-    "description": "Yandere Demons <img alt=\"The Puppet Complex\" src=\"https://img.itch.zone/aW1nLzMzNzM3OTYxLnBuZw==/315x250%23c/gGwmb0.png\"/>",
-    "download": "https://tofubis.itch.io/the-puppet-complex",
     "source": "https://itch.io",
     "emulator": "Android"
   },
@@ -12625,38 +12655,38 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android-withered-flower-free-visual-novel-windows-android-",
-    "title": "Withered Flower [Free] [Visual Novel] [Windows] [Android]",
+    "id": "itch-android-wwf-the-golden-era-free-fighting-windows-android-",
+    "title": "WWF: The Golden Era [Free] [Fighting] [Windows] [Android]",
     "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzM0Mjg5MTI1LmpwZw==/315x250%23c/JgW6Fr.jpg",
-    "cover": "https://img.itch.zone/aW1nLzM0Mjg5MTI1LmpwZw==/315x250%23c/JgW6Fr.jpg",
+    "image": "https://img.itch.zone/aW1nLzM0NDk5MzMzLnBuZw==/315x250%23c/gY6AO2.png",
+    "cover": "https://img.itch.zone/aW1nLzM0NDk5MzMzLnBuZw==/315x250%23c/gY6AO2.png",
     "screenshots": [],
-    "description": "Una novela visual de Minecraft sobre unos mods de terror populares entre la comunidad. <img alt=\"Withered Flower\" src=\"https://img.itch.zone/aW1nLzM0Mjg5MTI1LmpwZw==/315x250%23c/JgW6Fr.jpg\"/>",
-    "download": "https://lanny56.itch.io/withered-flower",
+    "description": "Six 16-bit WWF games in one. Free for PC and Android, plus a patch for the SNES. <img alt=\"WWF: The Golden Era\" src=\"https://img.itch.zone/aW1nLzM0NDk5MzMzLnBuZw==/315x250%23c/gY6AO2.png\"/>",
+    "download": "https://heybotgaming.itch.io/wwf-the-golden-era",
     "source": "https://itch.io",
     "emulator": "Android"
   },
   {
-    "id": "itch-android-he-wasn-t-in-the-code-free-visual-novel-windows-macos-linux-android-",
-    "title": "He Wasn't In The Code [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "id": "itch-android-neo-forge-mtg-commander-vs-ai-free-card-game-windows-macos-linux-android-",
+    "title": "Neo Forge: MTG Commander vs AI [Free] [Card Game] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzMzODk2MDM5LmpwZWc=/315x250%23c/Zg6LCd.jpeg",
-    "cover": "https://img.itch.zone/aW1nLzMzODk2MDM5LmpwZWc=/315x250%23c/Zg6LCd.jpeg",
+    "image": "https://img.itch.zone/aW1nLzMwOTg2NTg1LmdpZg==/original/U7JpR0.gif",
+    "cover": "https://img.itch.zone/aW1nLzMwOTg2NTg1LmdpZg==/original/U7JpR0.gif",
     "screenshots": [],
-    "description": "He was never part of the game, he wasn't in the code. <img alt=\"He Wasn't In The Code\" src=\"https://img.itch.zone/aW1nLzMzODk2MDM5LmpwZWc=/315x250%23c/Zg6LCd.jpeg\"/>",
-    "download": "https://lyddd.itch.io/he-wasnt-in-the-code",
+    "description": "Play Magic: The Gathering vs AI: Commander/EDH, Horde mode, Draft and a roguelite, on PC and Android. Free, offline. <img alt=\"Neo Forge: MTG Commander vs AI\" src=\"https://img.itch.zone/aW1nLzMwOTg2NTg1LmdpZg==/original/U7JpR0.gif\"/>",
+    "download": "https://dokkodolabs.itch.io/neo-forge",
     "source": "https://itch.io",
     "emulator": "Android"
   },
   {
-    "id": "itch-android-trapped-with-jester-22-off-free-visual-novel-windows-macos-linux-android-",
-    "title": "Trapped with Jester [22% Off] [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "id": "itch-android-butcher-me-not-free-visual-novel-windows-android-",
+    "title": "Butcher-Me-Not [Free] [Visual Novel] [Windows] [Android]",
     "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzk2NDE4MDMuZ2lm/original/vMHUtd.gif",
-    "cover": "https://img.itch.zone/aW1nLzk2NDE4MDMuZ2lm/original/vMHUtd.gif",
+    "image": "https://img.itch.zone/aW1nLzI5MTU1MjgzLnBuZw==/315x250%23c/Onm02m.png",
+    "cover": "https://img.itch.zone/aW1nLzI5MTU1MjgzLnBuZw==/315x250%23c/Onm02m.png",
     "screenshots": [],
-    "description": "You wake up in a carriage with an annoying stranger... <img alt=\"Trapped with Jester\" src=\"https://img.itch.zone/aW1nLzk2NDE4MDMuZ2lm/original/vMHUtd.gif\"/>",
-    "download": "https://ant-san.itch.io/jester",
+    "description": "<img alt=\"Butcher-Me-Not\" src=\"https://img.itch.zone/aW1nLzI5MTU1MjgzLnBuZw==/315x250%23c/Onm02m.png\"/>",
+    "download": "https://arrokoth486958.itch.io/butcher-me-not",
     "source": "https://itch.io",
     "emulator": "Android"
   },
@@ -12685,30 +12715,6 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android-dating-killmulator-2-free-visual-novel-windows-linux-android-",
-    "title": "Dating Killmulator 2 [Free] [Visual Novel] [Windows] [Linux] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzI2NDU3OTc4LnBuZw==/315x250%23c/RxH%2BKG.png",
-    "cover": "https://img.itch.zone/aW1nLzI2NDU3OTc4LnBuZw==/315x250%23c/RxH%2BKG.png",
-    "screenshots": [],
-    "description": "A comedic dating sim about surviving the complexities of modern love (and serial killers). <img alt=\"Dating Killmulator 2\" src=\"https://img.itch.zone/aW1nLzI2NDU3OTc4LnBuZw==/315x250%23c/RxH%2BKG.png\"/>",
-    "download": "https://coolom-games.itch.io/dating-killmulator-2",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
-    "id": "itch-android-supertuxkart-free-racing-windows-macos-linux-android-",
-    "title": "SuperTuxKart [Free] [Racing] [Windows] [macOS] [Linux] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1hZ2UvODM1MDIvMzkzNDQyLmpwZw==/315x250%23c/P%2F2%2BKM.jpg",
-    "cover": "https://img.itch.zone/aW1hZ2UvODM1MDIvMzkzNDQyLmpwZw==/315x250%23c/P%2F2%2BKM.jpg",
-    "screenshots": [],
-    "description": "A go kart racing game featuring Tux & Friends <img alt=\"SuperTuxKart\" src=\"https://img.itch.zone/aW1hZ2UvODM1MDIvMzkzNDQyLmpwZw==/315x250%23c/P%2F2%2BKM.jpg\"/>",
-    "download": "https://supertuxkart.itch.io/supertuxkart",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
     "id": "itch-android-heartstop-tour-full-game-free-visual-novel-windows-macos-linux-android-",
     "title": "Heartstop Tour [FULL GAME] [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
@@ -12721,38 +12727,26 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android-butcher-me-not-free-visual-novel-windows-android-",
-    "title": "Butcher-Me-Not [Free] [Visual Novel] [Windows] [Android]",
+    "id": "itch-android-dating-killmulator-2-free-visual-novel-windows-linux-android-",
+    "title": "Dating Killmulator 2 [Free] [Visual Novel] [Windows] [Linux] [Android]",
     "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzI5MTU1MjgzLnBuZw==/315x250%23c/Onm02m.png",
-    "cover": "https://img.itch.zone/aW1nLzI5MTU1MjgzLnBuZw==/315x250%23c/Onm02m.png",
+    "image": "https://img.itch.zone/aW1nLzI2NDU3OTc4LnBuZw==/315x250%23c/RxH%2BKG.png",
+    "cover": "https://img.itch.zone/aW1nLzI2NDU3OTc4LnBuZw==/315x250%23c/RxH%2BKG.png",
     "screenshots": [],
-    "description": "<img alt=\"Butcher-Me-Not\" src=\"https://img.itch.zone/aW1nLzI5MTU1MjgzLnBuZw==/315x250%23c/Onm02m.png\"/>",
-    "download": "https://arrokoth486958.itch.io/butcher-me-not",
+    "description": "A comedic dating sim about surviving the complexities of modern love (and serial killers). <img alt=\"Dating Killmulator 2\" src=\"https://img.itch.zone/aW1nLzI2NDU3OTc4LnBuZw==/315x250%23c/RxH%2BKG.png\"/>",
+    "download": "https://coolom-games.itch.io/dating-killmulator-2",
     "source": "https://itch.io",
     "emulator": "Android"
   },
   {
-    "id": "itch-android-lookouts-free-visual-novel-windows-android-",
-    "title": "Lookouts [Free] [Visual Novel] [Windows] [Android]",
+    "id": "itch-android-he-wasn-t-in-the-code-free-visual-novel-windows-macos-linux-android-",
+    "title": "He Wasn't In The Code [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzg1NDg5OTUucG5n/315x250%23c/xFnrlZ.png",
-    "cover": "https://img.itch.zone/aW1nLzg1NDg5OTUucG5n/315x250%23c/xFnrlZ.png",
+    "image": "https://img.itch.zone/aW1nLzMzODk2MDM5LmpwZWc=/315x250%23c/Zg6LCd.jpeg",
+    "cover": "https://img.itch.zone/aW1nLzMzODk2MDM5LmpwZWc=/315x250%23c/Zg6LCd.jpeg",
     "screenshots": [],
-    "description": "A fateful meeting of queer outlaws in the desert. <img alt=\"Lookouts\" src=\"https://img.itch.zone/aW1nLzg1NDg5OTUucG5n/315x250%23c/xFnrlZ.png\"/>",
-    "download": "https://paranoidhawk.itch.io/lookouts",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
-    "id": "itch-android-re-gacha-gacha-life-mod-free-simulation-windows-linux-android-",
-    "title": "Re:Gacha - Gacha Life Mod [Free] [Simulation] [Windows] [Linux] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzMzMTkwODc2LmpwZw==/315x250%23c/73H5cM.jpg",
-    "cover": "https://img.itch.zone/aW1nLzMzMTkwODc2LmpwZw==/315x250%23c/73H5cM.jpg",
-    "screenshots": [],
-    "description": "A fan mod of Gacha Life PC with new colours, presets, effects, poses and much more. <img alt=\"Re:Gacha - Gacha Life Mod\" src=\"https://img.itch.zone/aW1nLzMzMTkwODc2LmpwZw==/315x250%23c/73H5cM.jpg\"/>",
-    "download": "https://lil-blushy-bat.itch.io/regacha",
+    "description": "He was never part of the game, he wasn't in the code. <img alt=\"He Wasn't In The Code\" src=\"https://img.itch.zone/aW1nLzMzODk2MDM5LmpwZWc=/315x250%23c/Zg6LCd.jpeg\"/>",
+    "download": "https://lyddd.itch.io/he-wasnt-in-the-code",
     "source": "https://itch.io",
     "emulator": "Android"
   },
@@ -12769,14 +12763,50 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android--saihate-station-free-adventure-windows-macos-",
-    "title": "さいはて駅 ｜Saihate Station [Free] [Adventure] [Windows] [macOS]",
+    "id": "itch-android-re-gacha-gacha-life-mod-free-simulation-windows-linux-android-",
+    "title": "Re:Gacha - Gacha Life Mod [Free] [Simulation] [Windows] [Linux] [Android]",
     "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzE2MzQ3MzAxLmpwZw==/315x250%23c/2WaXn9.jpg",
-    "cover": "https://img.itch.zone/aW1nLzE2MzQ3MzAxLmpwZw==/315x250%23c/2WaXn9.jpg",
+    "image": "https://img.itch.zone/aW1nLzMzMTkwODc2LmpwZw==/315x250%23c/73H5cM.jpg",
+    "cover": "https://img.itch.zone/aW1nLzMzMTkwODc2LmpwZw==/315x250%23c/73H5cM.jpg",
     "screenshots": [],
-    "description": "Exploration, horror, adventure, love-hate relationship <img alt=\"さいはて駅 ｜Saihate Station\" src=\"https://img.itch.zone/aW1nLzE2MzQ3MzAxLmpwZw==/315x250%23c/2WaXn9.jpg\"/>",
-    "download": "https://viv8k.itch.io/saihateeki",
+    "description": "A fan mod of Gacha Life PC with new colours, presets, effects, poses and much more. <img alt=\"Re:Gacha - Gacha Life Mod\" src=\"https://img.itch.zone/aW1nLzMzMTkwODc2LmpwZw==/315x250%23c/73H5cM.jpg\"/>",
+    "download": "https://lil-blushy-bat.itch.io/regacha",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
+    "id": "itch-android-trapped-with-jester-22-off-free-visual-novel-windows-macos-linux-android-",
+    "title": "Trapped with Jester [22% Off] [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzk2NDE4MDMuZ2lm/original/vMHUtd.gif",
+    "cover": "https://img.itch.zone/aW1nLzk2NDE4MDMuZ2lm/original/vMHUtd.gif",
+    "screenshots": [],
+    "description": "You wake up in a carriage with an annoying stranger... <img alt=\"Trapped with Jester\" src=\"https://img.itch.zone/aW1nLzk2NDE4MDMuZ2lm/original/vMHUtd.gif\"/>",
+    "download": "https://ant-san.itch.io/jester",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
+    "id": "itch-android-lookouts-free-visual-novel-windows-android-",
+    "title": "Lookouts [Free] [Visual Novel] [Windows] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzg1NDg5OTUucG5n/315x250%23c/xFnrlZ.png",
+    "cover": "https://img.itch.zone/aW1nLzg1NDg5OTUucG5n/315x250%23c/xFnrlZ.png",
+    "screenshots": [],
+    "description": "A fateful meeting of queer outlaws in the desert. <img alt=\"Lookouts\" src=\"https://img.itch.zone/aW1nLzg1NDg5OTUucG5n/315x250%23c/xFnrlZ.png\"/>",
+    "download": "https://paranoidhawk.itch.io/lookouts",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
+    "id": "itch-android-chromatic-agape-new-demo-free-visual-novel-windows-macos-linux-android-",
+    "title": "Chromatic Agape [New Demo] [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzE1NTg0ODU4LnBuZw==/315x250%23c/HXGH%2Fs.png",
+    "cover": "https://img.itch.zone/aW1nLzE1NTg0ODU4LnBuZw==/315x250%23c/HXGH%2Fs.png",
+    "screenshots": [],
+    "description": "Even the purest love can be corrupted... <img alt=\"Chromatic Agape [New Demo]\" src=\"https://img.itch.zone/aW1nLzE1NTg0ODU4LnBuZw==/315x250%23c/HXGH%2Fs.png\"/>",
+    "download": "https://deniz-g-lerosi.itch.io/chromatic-agape",
     "source": "https://itch.io",
     "emulator": "Android"
   }
