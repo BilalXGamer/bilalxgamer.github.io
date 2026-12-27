@@ -12420,6 +12420,36 @@
     "catalogSource": "Romspedia"
   },
   {
+    "id": "romspedia-crazy-taxi-fare-wars",
+    "title": "Crazy Taxi - Fare Wars",
+    "category": "PSP",
+    "image": "https://static.romspedia.com/webp/roms/crazy-taxi-fare-wars-psp-cover.webp",
+    "cover": "https://static.romspedia.com/webp/roms/crazy-taxi-fare-wars-psp-cover.webp",
+    "screenshots": [],
+    "description": "Explore this PlayStation Portable game on BILALXGAMER. Check the original source page for its release information and game specifications. This listing is for game information and cover artwork; use your own legally created game backup with PPSSPP.",
+    "download": "https://www.romspedia.com/roms/playstation-portable/crazy-taxi-fare-wars",
+    "downloadLabel": "VIEW GAME DETAILS",
+    "source": "https://www.romspedia.com/roms/playstation-portable/crazy-taxi-fare-wars",
+    "emulator": "PPSSPP",
+    "format": "See original game details",
+    "catalogSource": "Romspedia"
+  },
+  {
+    "id": "romspedia-loco-roco-europe",
+    "title": "Loco Roco Europe",
+    "category": "PSP",
+    "image": "https://static.romspedia.com/webp/roms/loco-roco-psp-cover-eu.webp",
+    "cover": "https://static.romspedia.com/webp/roms/loco-roco-psp-cover-eu.webp",
+    "screenshots": [],
+    "description": "Explore this PlayStation Portable game on BILALXGAMER. Check the original source page for its release information and game specifications. This listing is for game information and cover artwork; use your own legally created game backup with PPSSPP.",
+    "download": "https://www.romspedia.com/roms/playstation-portable/loco-roco-europe",
+    "downloadLabel": "VIEW GAME DETAILS",
+    "source": "https://www.romspedia.com/roms/playstation-portable/loco-roco-europe",
+    "emulator": "PPSSPP",
+    "format": "See original game details",
+    "catalogSource": "Romspedia"
+  },
+  {
     "id": "psp-god-of-war-chains-of-olympus",
     "title": "God of War: Chains of Olympus",
     "category": "PSP",
@@ -12439,18 +12469,6 @@
     "catalogSource": "Curated"
   },
   {
-    "id": "itch-android-early-shift-free-visual-novel-windows-macos-linux-android-",
-    "title": "Early Shift [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzIzNDUzNTE5LnBuZw==/315x250%23c/53cKxF.png",
-    "cover": "https://img.itch.zone/aW1nLzIzNDUzNTE5LnBuZw==/315x250%23c/53cKxF.png",
-    "screenshots": [],
-    "description": "Queer Furry Dating Visual Novel <img alt=\"Early Shift\" src=\"https://img.itch.zone/aW1nLzIzNDUzNTE5LnBuZw==/315x250%23c/53cKxF.png\"/>",
-    "download": "https://noisybear.itch.io/early-shift",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
     "id": "itch-android-where-the-demon-lurks-free-visual-novel-windows-macos-linux-android-",
     "title": "Where The Demon Lurks [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
@@ -12463,14 +12481,14 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android-ikigai-university-free-visual-novel-windows-macos-linux-android-",
-    "title": "Ikigai University [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "id": "itch-android-early-shift-free-visual-novel-windows-macos-linux-android-",
+    "title": "Early Shift [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzI5ODUxMzY2LnBuZw==/315x250%23c/c0mxeu.png",
-    "cover": "https://img.itch.zone/aW1nLzI5ODUxMzY2LnBuZw==/315x250%23c/c0mxeu.png",
+    "image": "https://img.itch.zone/aW1nLzIzNDUzNTE5LnBuZw==/315x250%23c/53cKxF.png",
+    "cover": "https://img.itch.zone/aW1nLzIzNDUzNTE5LnBuZw==/315x250%23c/53cKxF.png",
     "screenshots": [],
-    "description": "Find Your Ikigai <img alt=\"Ikigai University\" src=\"https://img.itch.zone/aW1nLzI5ODUxMzY2LnBuZw==/315x250%23c/c0mxeu.png\"/>",
-    "download": "https://malevolentgames.itch.io/ikigai-university",
+    "description": "Queer Furry Dating Visual Novel <img alt=\"Early Shift\" src=\"https://img.itch.zone/aW1nLzIzNDUzNTE5LnBuZw==/315x250%23c/53cKxF.png\"/>",
+    "download": "https://noisybear.itch.io/early-shift",
     "source": "https://itch.io",
     "emulator": "Android"
   },
@@ -12487,14 +12505,14 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android-the-freak-circus-free-visual-novel-windows-macos-linux-android-",
-    "title": "The Freak Circus [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "id": "itch-android-helping-your-boyfriend-free-visual-novel-windows-macos-android-",
+    "title": "Helping Your Boyfriend [Free] [Visual Novel] [Windows] [macOS] [Android]",
     "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzIxNjQxODI1LnBuZw==/315x250%23c/LC5bpl.png",
-    "cover": "https://img.itch.zone/aW1nLzIxNjQxODI1LnBuZw==/315x250%23c/LC5bpl.png",
+    "image": "https://img.itch.zone/aW1nLzMwMTM1Mzc4LmdpZg==/original/U2DC5U.gif",
+    "cover": "https://img.itch.zone/aW1nLzMwMTM1Mzc4LmdpZg==/original/U2DC5U.gif",
     "screenshots": [],
-    "description": "18+ Yandere <img alt=\"The Freak Circus\" src=\"https://img.itch.zone/aW1nLzIxNjQxODI1LnBuZw==/315x250%23c/LC5bpl.png\"/>",
-    "download": "https://garula.itch.io/the-freak-circus",
+    "description": "Help your boyfriend fix his favorite toy♡ <img alt=\"Helping Your Boyfriend\" src=\"https://img.itch.zone/aW1nLzMwMTM1Mzc4LmdpZg==/original/U2DC5U.gif\"/>",
+    "download": "https://zieelane.itch.io/helping-your-boyfriend",
     "source": "https://itch.io",
     "emulator": "Android"
   },
@@ -12511,14 +12529,14 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android-helping-your-boyfriend-free-visual-novel-windows-macos-android-",
-    "title": "Helping Your Boyfriend [Free] [Visual Novel] [Windows] [macOS] [Android]",
+    "id": "itch-android-the-freak-circus-free-visual-novel-windows-macos-linux-android-",
+    "title": "The Freak Circus [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzMwMTM1Mzc4LmdpZg==/original/U2DC5U.gif",
-    "cover": "https://img.itch.zone/aW1nLzMwMTM1Mzc4LmdpZg==/original/U2DC5U.gif",
+    "image": "https://img.itch.zone/aW1nLzIxNjQxODI1LnBuZw==/315x250%23c/LC5bpl.png",
+    "cover": "https://img.itch.zone/aW1nLzIxNjQxODI1LnBuZw==/315x250%23c/LC5bpl.png",
     "screenshots": [],
-    "description": "Help your boyfriend fix his favorite toy♡ <img alt=\"Helping Your Boyfriend\" src=\"https://img.itch.zone/aW1nLzMwMTM1Mzc4LmdpZg==/original/U2DC5U.gif\"/>",
-    "download": "https://zieelane.itch.io/helping-your-boyfriend",
+    "description": "18+ Yandere <img alt=\"The Freak Circus\" src=\"https://img.itch.zone/aW1nLzIxNjQxODI1LnBuZw==/315x250%23c/LC5bpl.png\"/>",
+    "download": "https://garula.itch.io/the-freak-circus",
     "source": "https://itch.io",
     "emulator": "Android"
   },
@@ -12547,14 +12565,14 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android-mindustry-free-strategy-windows-macos-linux-android-",
-    "title": "Mindustry [Free] [Strategy] [Windows] [macOS] [Linux] [Android]",
+    "id": "itch-android-ikigai-university-free-visual-novel-windows-macos-linux-android-",
+    "title": "Ikigai University [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzI2NjkyMjUxLnBuZw==/315x250%23c/ojkigl.png",
-    "cover": "https://img.itch.zone/aW1nLzI2NjkyMjUxLnBuZw==/315x250%23c/ojkigl.png",
+    "image": "https://img.itch.zone/aW1nLzI5ODUxMzY2LnBuZw==/315x250%23c/c0mxeu.png",
+    "cover": "https://img.itch.zone/aW1nLzI5ODUxMzY2LnBuZw==/315x250%23c/c0mxeu.png",
     "screenshots": [],
-    "description": "The automation tower defense game <img alt=\"Mindustry\" src=\"https://img.itch.zone/aW1nLzI2NjkyMjUxLnBuZw==/315x250%23c/ojkigl.png\"/>",
-    "download": "https://anuke.itch.io/mindustry",
+    "description": "Find Your Ikigai <img alt=\"Ikigai University\" src=\"https://img.itch.zone/aW1nLzI5ODUxMzY2LnBuZw==/315x250%23c/c0mxeu.png\"/>",
+    "download": "https://malevolentgames.itch.io/ikigai-university",
     "source": "https://itch.io",
     "emulator": "Android"
   },
@@ -12571,6 +12589,18 @@
     "emulator": "Android"
   },
   {
+    "id": "itch-android-mindustry-free-strategy-windows-macos-linux-android-",
+    "title": "Mindustry [Free] [Strategy] [Windows] [macOS] [Linux] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzI2NjkyMjUxLnBuZw==/315x250%23c/ojkigl.png",
+    "cover": "https://img.itch.zone/aW1nLzI2NjkyMjUxLnBuZw==/315x250%23c/ojkigl.png",
+    "screenshots": [],
+    "description": "The automation tower defense game <img alt=\"Mindustry\" src=\"https://img.itch.zone/aW1nLzI2NjkyMjUxLnBuZw==/315x250%23c/ojkigl.png\"/>",
+    "download": "https://anuke.itch.io/mindustry",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
     "id": "itch-android-knee-deep-demo-free-visual-novel-windows-macos-linux-android-",
     "title": "Knee Deep! [DEMO] [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
@@ -12583,14 +12613,14 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android-my-fianc-is-a-fiend-demo-free-visual-novel-windows-macos-linux-android-",
-    "title": "My Fiancé is a Fiend [DEMO] [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "id": "itch-android-kingdom-of-marionettes-demo-free-visual-novel-windows-macos-linux-android-",
+    "title": "Kingdom Of Marionettes (DEMO) [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzI4MTY1ODczLnBuZw==/315x250%23c/RszzRk.png",
-    "cover": "https://img.itch.zone/aW1nLzI4MTY1ODczLnBuZw==/315x250%23c/RszzRk.png",
+    "image": "https://img.itch.zone/aW1nLzI1NDA1NTM0LnBuZw==/315x250%23c/yuLYQI.png",
+    "cover": "https://img.itch.zone/aW1nLzI1NDA1NTM0LnBuZw==/315x250%23c/yuLYQI.png",
     "screenshots": [],
-    "description": "The king, the Priest, the Knight, the Jester, and the Scribe all want your attention. But can you survive? <img alt=\"My Fiancé is a Fiend [DEMO]\" src=\"https://img.itch.zone/aW1nLzI4MTY1ODczLnBuZw==/315x250%23c/RszzRk.png\"/>",
-    "download": "https://akilargie.itch.io/my-fiance-is-a-fiend",
+    "description": "Would you be willing to wear this crown upon your head, Your Majesty? <img alt=\"Kingdom Of Marionettes (DEMO)\" src=\"https://img.itch.zone/aW1nLzI1NDA1NTM0LnBuZw==/315x250%23c/yuLYQI.png\"/>",
+    "download": "https://thepipiw.itch.io/kingdom-of-marionettes",
     "source": "https://itch.io",
     "emulator": "Android"
   },
@@ -12619,26 +12649,38 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android-kingdom-of-marionettes-demo-free-visual-novel-windows-macos-linux-android-",
-    "title": "Kingdom Of Marionettes (DEMO) [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "id": "itch-android-my-fianc-is-a-fiend-demo-free-visual-novel-windows-macos-linux-android-",
+    "title": "My Fiancé is a Fiend [DEMO] [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzI1NDA1NTM0LnBuZw==/315x250%23c/yuLYQI.png",
-    "cover": "https://img.itch.zone/aW1nLzI1NDA1NTM0LnBuZw==/315x250%23c/yuLYQI.png",
+    "image": "https://img.itch.zone/aW1nLzI4MTY1ODczLnBuZw==/315x250%23c/RszzRk.png",
+    "cover": "https://img.itch.zone/aW1nLzI4MTY1ODczLnBuZw==/315x250%23c/RszzRk.png",
     "screenshots": [],
-    "description": "Would you be willing to wear this crown upon your head, Your Majesty? <img alt=\"Kingdom Of Marionettes (DEMO)\" src=\"https://img.itch.zone/aW1nLzI1NDA1NTM0LnBuZw==/315x250%23c/yuLYQI.png\"/>",
-    "download": "https://thepipiw.itch.io/kingdom-of-marionettes",
+    "description": "The king, the Priest, the Knight, the Jester, and the Scribe all want your attention. But can you survive? <img alt=\"My Fiancé is a Fiend [DEMO]\" src=\"https://img.itch.zone/aW1nLzI4MTY1ODczLnBuZw==/315x250%23c/RszzRk.png\"/>",
+    "download": "https://akilargie.itch.io/my-fiance-is-a-fiend",
     "source": "https://itch.io",
     "emulator": "Android"
   },
   {
-    "id": "itch-android-while-the-lights-are-on-free-visual-novel-windows-macos-linux-android-",
-    "title": "While the Lights Are On [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "id": "itch-android-home-is-where-he-is-day-2-available-free-visual-novel-windows-macos-linux-android-",
+    "title": "Home Is Where He Is (DAY 2 AVAILABLE) [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzM0Mzk0MDA0LmpwZw==/315x250%23c/Tz%2B8N3.jpg",
-    "cover": "https://img.itch.zone/aW1nLzM0Mzk0MDA0LmpwZw==/315x250%23c/Tz%2B8N3.jpg",
+    "image": "https://img.itch.zone/aW1nLzI3NjgyOTk5LnBuZw==/315x250%23c/cTFOK%2B.png",
+    "cover": "https://img.itch.zone/aW1nLzI3NjgyOTk5LnBuZw==/315x250%23c/cTFOK%2B.png",
     "screenshots": [],
-    "description": "You're back at your grandpa's farm, but this time, Silas is no longer the friend you can't remember-he's your boyfriend! <img alt=\"While the Lights Are On\" src=\"https://img.itch.zone/aW1nLzM0Mzk0MDA0LmpwZw==/315x250%23c/Tz%2B8N3.jpg\"/>",
-    "download": "https://oniray.itch.io/while-the-lights-are-on",
+    "description": "A twisted romance in a decaying house. <img alt=\"Home Is Where He Is (DAY 2 AVAILABLE)\" src=\"https://img.itch.zone/aW1nLzI3NjgyOTk5LnBuZw==/315x250%23c/cTFOK%2B.png\"/>",
+    "download": "https://echo0bat.itch.io/hiwhi",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
+    "id": "itch-android--our-life-beginnings-always-free-visual-novel-windows-macos-linux-android-",
+    "title": "​Our Life: Beginnings & Always [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzcwMTIxNDMucG5n/315x250%23c/BalGQb.png",
+    "cover": "https://img.itch.zone/aW1nLzcwMTIxNDMucG5n/315x250%23c/BalGQb.png",
+    "screenshots": [],
+    "description": "Grow from childhood to adulthood with the lonely boy next door in this near-fully customizable visual novel. <img alt=\"​Our Life: Beginnings & Always\" src=\"https://img.itch.zone/aW1nLzcwMTIxNDMucG5n/315x250%23c/BalGQb.png\"/>",
+    "download": "https://gbpatch.itch.io/our-life",
     "source": "https://itch.io",
     "emulator": "Android"
   },
@@ -12667,62 +12709,14 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android-toki-c64-remastered-free-platformer-windows-macos-linux-android-",
-    "title": "Toki C64 Remastered [Free] [Platformer] [Windows] [macOS] [Linux] [Android]",
+    "id": "itch-android-dating-killmulator-free-visual-novel-windows-macos-linux-android-",
+    "title": "Dating Killmulator [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzM0NzAyMzQxLnBuZw==/315x250%23c/gpDp%2Fs.png",
-    "cover": "https://img.itch.zone/aW1nLzM0NzAyMzQxLnBuZw==/315x250%23c/gpDp%2Fs.png",
+    "image": "https://img.itch.zone/aW1nLzI2NDU3OTc1LnBuZw==/315x250%23c/UYEikE.png",
+    "cover": "https://img.itch.zone/aW1nLzI2NDU3OTc1LnBuZw==/315x250%23c/UYEikE.png",
     "screenshots": [],
-    "description": "A radical remaster of Toki for the Commodore 64 (Ocean, 1991): better looking, better playing and a lot more fun! <img alt=\"Toki C64 Remastered\" src=\"https://img.itch.zone/aW1nLzM0NzAyMzQxLnBuZw==/315x250%23c/gpDp%2Fs.png\"/>",
-    "download": "https://daves-retro-forge.itch.io/toki-c64-remastered",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
-    "id": "itch-android--our-life-beginnings-always-free-visual-novel-windows-macos-linux-android-",
-    "title": "​Our Life: Beginnings & Always [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzcwMTIxNDMucG5n/315x250%23c/BalGQb.png",
-    "cover": "https://img.itch.zone/aW1nLzcwMTIxNDMucG5n/315x250%23c/BalGQb.png",
-    "screenshots": [],
-    "description": "Grow from childhood to adulthood with the lonely boy next door in this near-fully customizable visual novel. <img alt=\"​Our Life: Beginnings & Always\" src=\"https://img.itch.zone/aW1nLzcwMTIxNDMucG5n/315x250%23c/BalGQb.png\"/>",
-    "download": "https://gbpatch.itch.io/our-life",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
-    "id": "itch-android-home-is-where-he-is-day-2-available-free-visual-novel-windows-macos-linux-android-",
-    "title": "Home Is Where He Is (DAY 2 AVAILABLE) [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzI3NjgyOTk5LnBuZw==/315x250%23c/cTFOK%2B.png",
-    "cover": "https://img.itch.zone/aW1nLzI3NjgyOTk5LnBuZw==/315x250%23c/cTFOK%2B.png",
-    "screenshots": [],
-    "description": "A twisted romance in a decaying house. <img alt=\"Home Is Where He Is (DAY 2 AVAILABLE)\" src=\"https://img.itch.zone/aW1nLzI3NjgyOTk5LnBuZw==/315x250%23c/cTFOK%2B.png\"/>",
-    "download": "https://echo0bat.itch.io/hiwhi",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
-    "id": "itch-android-the-puppet-complex-free-visual-novel-windows-macos-linux-android-",
-    "title": "The Puppet Complex [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzMzNzM3OTYxLnBuZw==/315x250%23c/gGwmb0.png",
-    "cover": "https://img.itch.zone/aW1nLzMzNzM3OTYxLnBuZw==/315x250%23c/gGwmb0.png",
-    "screenshots": [],
-    "description": "Yandere Demons <img alt=\"The Puppet Complex\" src=\"https://img.itch.zone/aW1nLzMzNzM3OTYxLnBuZw==/315x250%23c/gGwmb0.png\"/>",
-    "download": "https://tofubis.itch.io/the-puppet-complex",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
-    "id": "itch-android-the-paradox-free-visual-novel-windows-macos-linux-android-",
-    "title": "The Paradox [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzM0NTg2NzY3LmpwZw==/315x250%23c/ToTufI.jpg",
-    "cover": "https://img.itch.zone/aW1nLzM0NTg2NzY3LmpwZw==/315x250%23c/ToTufI.jpg",
-    "screenshots": [],
-    "description": "<img alt=\"The Paradox\" src=\"https://img.itch.zone/aW1nLzM0NTg2NzY3LmpwZw==/315x250%23c/ToTufI.jpg\"/>",
-    "download": "https://binarybishop.itch.io/the-paradox",
+    "description": "A comedy dating sim about a serial killer, a popular guy, and a psychologist. <img alt=\"Dating Killmulator\" src=\"https://img.itch.zone/aW1nLzI2NDU3OTc1LnBuZw==/315x250%23c/UYEikE.png\"/>",
+    "download": "https://coolom-games.itch.io/datingkillmulator",
     "source": "https://itch.io",
     "emulator": "Android"
   },
@@ -12739,18 +12733,6 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android-dating-killmulator-free-visual-novel-windows-macos-linux-android-",
-    "title": "Dating Killmulator [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzI2NDU3OTc1LnBuZw==/315x250%23c/UYEikE.png",
-    "cover": "https://img.itch.zone/aW1nLzI2NDU3OTc1LnBuZw==/315x250%23c/UYEikE.png",
-    "screenshots": [],
-    "description": "A comedy dating sim about a serial killer, a popular guy, and a psychologist. <img alt=\"Dating Killmulator\" src=\"https://img.itch.zone/aW1nLzI2NDU3OTc1LnBuZw==/315x250%23c/UYEikE.png\"/>",
-    "download": "https://coolom-games.itch.io/datingkillmulator",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
     "id": "itch-android-fear-me-jeff-the-killer-s-dating-sim-free-visual-novel-windows-macos-linux-android-",
     "title": "Fear Me [Jeff the Killer's Dating Sim] [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
@@ -12763,14 +12745,14 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android-wwf-the-golden-era-free-fighting-windows-android-",
-    "title": "WWF: The Golden Era [Free] [Fighting] [Windows] [Android]",
+    "id": "itch-android-toki-c64-remastered-free-platformer-windows-macos-linux-android-",
+    "title": "Toki C64 Remastered [Free] [Platformer] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzM0NDk5MzMzLnBuZw==/315x250%23c/gY6AO2.png",
-    "cover": "https://img.itch.zone/aW1nLzM0NDk5MzMzLnBuZw==/315x250%23c/gY6AO2.png",
+    "image": "https://img.itch.zone/aW1nLzM0NzAyMzQxLnBuZw==/315x250%23c/gpDp%2Fs.png",
+    "cover": "https://img.itch.zone/aW1nLzM0NzAyMzQxLnBuZw==/315x250%23c/gpDp%2Fs.png",
     "screenshots": [],
-    "description": "Six 16-bit WWF games in one. Free for PC and Android, plus a patch for the SNES. <img alt=\"WWF: The Golden Era\" src=\"https://img.itch.zone/aW1nLzM0NDk5MzMzLnBuZw==/315x250%23c/gY6AO2.png\"/>",
-    "download": "https://heybotgaming.itch.io/wwf-the-golden-era",
+    "description": "A radical remaster of Toki for the Commodore 64 (Ocean, 1991): better looking, better playing and a lot more fun! <img alt=\"Toki C64 Remastered\" src=\"https://img.itch.zone/aW1nLzM0NzAyMzQxLnBuZw==/315x250%23c/gpDp%2Fs.png\"/>",
+    "download": "https://daves-retro-forge.itch.io/toki-c64-remastered",
     "source": "https://itch.io",
     "emulator": "Android"
   },
@@ -12787,14 +12769,26 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android-trashmageddon-recycled-free-strategy-windows-linux-android-",
-    "title": "trashmageddon: RECYCLED [Free] [Strategy] [Windows] [Linux] [Android]",
+    "id": "itch-android-lookouts-free-visual-novel-windows-android-",
+    "title": "Lookouts [Free] [Visual Novel] [Windows] [Android]",
     "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzI1NTEwNTg1LnBuZw==/315x250%23c/0p7mPK.png",
-    "cover": "https://img.itch.zone/aW1nLzI1NTEwNTg1LnBuZw==/315x250%23c/0p7mPK.png",
+    "image": "https://img.itch.zone/aW1nLzg1NDg5OTUucG5n/315x250%23c/xFnrlZ.png",
+    "cover": "https://img.itch.zone/aW1nLzg1NDg5OTUucG5n/315x250%23c/xFnrlZ.png",
     "screenshots": [],
-    "description": "Battle hordes of exterminatory machinery! <img alt=\"trashmageddon: RECYCLED\" src=\"https://img.itch.zone/aW1nLzI1NTEwNTg1LnBuZw==/315x250%23c/0p7mPK.png\"/>",
-    "download": "https://sensei-xiongmao.itch.io/trashmageddon-recycled",
+    "description": "A fateful meeting of queer outlaws in the desert. <img alt=\"Lookouts\" src=\"https://img.itch.zone/aW1nLzg1NDg5OTUucG5n/315x250%23c/xFnrlZ.png\"/>",
+    "download": "https://paranoidhawk.itch.io/lookouts",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
+    "id": "itch-android-while-the-lights-are-on-free-visual-novel-windows-macos-linux-android-",
+    "title": "While the Lights Are On [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzM0Mzk0MDA0LmpwZw==/315x250%23c/Tz%2B8N3.jpg",
+    "cover": "https://img.itch.zone/aW1nLzM0Mzk0MDA0LmpwZw==/315x250%23c/Tz%2B8N3.jpg",
+    "screenshots": [],
+    "description": "You're back at your grandpa's farm, but this time, Silas is no longer the friend you can't remember-he's your boyfriend! <img alt=\"While the Lights Are On\" src=\"https://img.itch.zone/aW1nLzM0Mzk0MDA0LmpwZw==/315x250%23c/Tz%2B8N3.jpg\"/>",
+    "download": "https://oniray.itch.io/while-the-lights-are-on",
     "source": "https://itch.io",
     "emulator": "Android"
   },
@@ -12811,6 +12805,54 @@
     "emulator": "Android"
   },
   {
+    "id": "itch-android-wwf-the-golden-era-free-fighting-windows-android-",
+    "title": "WWF: The Golden Era [Free] [Fighting] [Windows] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzM0NDk5MzMzLnBuZw==/315x250%23c/gY6AO2.png",
+    "cover": "https://img.itch.zone/aW1nLzM0NDk5MzMzLnBuZw==/315x250%23c/gY6AO2.png",
+    "screenshots": [],
+    "description": "Six 16-bit WWF games in one. Free for PC and Android, plus a patch for the SNES. <img alt=\"WWF: The Golden Era\" src=\"https://img.itch.zone/aW1nLzM0NDk5MzMzLnBuZw==/315x250%23c/gY6AO2.png\"/>",
+    "download": "https://heybotgaming.itch.io/wwf-the-golden-era",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
+    "id": "itch-android-the-paradox-free-visual-novel-windows-macos-linux-android-",
+    "title": "The Paradox [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzM0NTg2NzY3LmpwZw==/315x250%23c/ToTufI.jpg",
+    "cover": "https://img.itch.zone/aW1nLzM0NTg2NzY3LmpwZw==/315x250%23c/ToTufI.jpg",
+    "screenshots": [],
+    "description": "<img alt=\"The Paradox\" src=\"https://img.itch.zone/aW1nLzM0NTg2NzY3LmpwZw==/315x250%23c/ToTufI.jpg\"/>",
+    "download": "https://binarybishop.itch.io/the-paradox",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
+    "id": "itch-android-heartstop-tour-full-game-free-visual-novel-windows-macos-linux-android-",
+    "title": "Heartstop Tour [FULL GAME] [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzIxODA4ODk0LnBuZw==/315x250%23c/SxCY1Z.png",
+    "cover": "https://img.itch.zone/aW1nLzIxODA4ODk0LnBuZw==/315x250%23c/SxCY1Z.png",
+    "screenshots": [],
+    "description": "Spend 4 days with 2 boy failures. <img alt=\"Heartstop Tour [FULL GAME]\" src=\"https://img.itch.zone/aW1nLzIxODA4ODk0LnBuZw==/315x250%23c/SxCY1Z.png\"/>",
+    "download": "https://comfortkuma.itch.io/heartstop-tour",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
+    "id": "itch-android-the-puppet-complex-free-visual-novel-windows-macos-linux-android-",
+    "title": "The Puppet Complex [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzMzNzM3OTYxLnBuZw==/315x250%23c/gGwmb0.png",
+    "cover": "https://img.itch.zone/aW1nLzMzNzM3OTYxLnBuZw==/315x250%23c/gGwmb0.png",
+    "screenshots": [],
+    "description": "Yandere Demons <img alt=\"The Puppet Complex\" src=\"https://img.itch.zone/aW1nLzMzNzM3OTYxLnBuZw==/315x250%23c/gGwmb0.png\"/>",
+    "download": "https://tofubis.itch.io/the-puppet-complex",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
     "id": "itch-android-diagnosis-lovesick-demo-free-visual-novel-windows-macos-linux-android-",
     "title": "diagnosis lovesick (demo) [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
@@ -12819,18 +12861,6 @@
     "screenshots": [],
     "description": "<img alt=\"diagnosis lovesick (demo)\" src=\"https://img.itch.zone/aW1nLzMwNjMzOTE3LnBuZw==/315x250%23c/X%2Feqch.png\"/>",
     "download": "https://ubaepeach.itch.io/diagnosis-lovesick",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
-    "id": "itch-android-lookouts-free-visual-novel-windows-android-",
-    "title": "Lookouts [Free] [Visual Novel] [Windows] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzg1NDg5OTUucG5n/315x250%23c/xFnrlZ.png",
-    "cover": "https://img.itch.zone/aW1nLzg1NDg5OTUucG5n/315x250%23c/xFnrlZ.png",
-    "screenshots": [],
-    "description": "A fateful meeting of queer outlaws in the desert. <img alt=\"Lookouts\" src=\"https://img.itch.zone/aW1nLzg1NDg5OTUucG5n/315x250%23c/xFnrlZ.png\"/>",
-    "download": "https://paranoidhawk.itch.io/lookouts",
     "source": "https://itch.io",
     "emulator": "Android"
   },
@@ -12847,18 +12877,6 @@
     "emulator": "Android"
   },
   {
-    "id": "itch-android-mushroom-musume-20-off-free-interactive-fiction-windows-macos-linux-android-",
-    "title": "Mushroom Musume [20% Off] [Free] [Interactive Fiction] [Windows] [macOS] [Linux] [Android]",
-    "category": "Android",
-    "image": "https://img.itch.zone/aW1nLzE0MjQxOTY1LmdpZg==/original/NnCwmB.gif",
-    "cover": "https://img.itch.zone/aW1nLzE0MjQxOTY1LmdpZg==/original/NnCwmB.gif",
-    "screenshots": [],
-    "description": "Grow a mushroom from a spore to a fine young woman! <img alt=\"Mushroom Musume\" src=\"https://img.itch.zone/aW1nLzE0MjQxOTY1LmdpZg==/original/NnCwmB.gif\"/>",
-    "download": "https://mortallymoonstruckgames.itch.io/mushroom-musume",
-    "source": "https://itch.io",
-    "emulator": "Android"
-  },
-  {
     "id": "itch-android-trapped-with-jester-22-off-free-visual-novel-windows-macos-linux-android-",
     "title": "Trapped with Jester [22% Off] [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
     "category": "Android",
@@ -12867,6 +12885,18 @@
     "screenshots": [],
     "description": "You wake up in a carriage with an annoying stranger... <img alt=\"Trapped with Jester\" src=\"https://img.itch.zone/aW1nLzk2NDE4MDMuZ2lm/original/vMHUtd.gif\"/>",
     "download": "https://ant-san.itch.io/jester",
+    "source": "https://itch.io",
+    "emulator": "Android"
+  },
+  {
+    "id": "itch-android-chromatic-agape-new-demo-free-visual-novel-windows-macos-linux-android-",
+    "title": "Chromatic Agape [New Demo] [Free] [Visual Novel] [Windows] [macOS] [Linux] [Android]",
+    "category": "Android",
+    "image": "https://img.itch.zone/aW1nLzE1NTg0ODU4LnBuZw==/315x250%23c/HXGH%2Fs.png",
+    "cover": "https://img.itch.zone/aW1nLzE1NTg0ODU4LnBuZw==/315x250%23c/HXGH%2Fs.png",
+    "screenshots": [],
+    "description": "Even the purest love can be corrupted... <img alt=\"Chromatic Agape [New Demo]\" src=\"https://img.itch.zone/aW1nLzE1NTg0ODU4LnBuZw==/315x250%23c/HXGH%2Fs.png\"/>",
+    "download": "https://deniz-g-lerosi.itch.io/chromatic-agape",
     "source": "https://itch.io",
     "emulator": "Android"
   }
